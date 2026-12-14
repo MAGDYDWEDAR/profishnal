@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>JINNY ADV | الجزار – Meta Ads Performance</title><style>
+:root{--sage:#5e8b7e;--sky:#a7c7e7;--ink:#2f3e46;--cream:#f1f5f4;--pink:#f8aeb7;--text:#f5faf9;--muted:#c9dddf;--line:rgba(240,250,249,.22);--glass:rgba(222,239,239,.105);--shadow:0 16px 60px #102c3430}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#365660;color:var(--text);line-height:1.8;font-size:15px}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{cursor:pointer;color:var(--text);border:1px solid #ffffff32;border-radius:12px;padding:9px 15px;background:#5e8b7e;transition:.2s}button:hover{transform:translateY(-2px);filter:brightness(1.12)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--pink);outline-offset:3px}.ghost{background:var(--glass)}.landscape{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}.veil{position:fixed;inset:0;background:linear-gradient(145deg,#203b4966,#16333e99 55%,#153b42e0);z-index:-1}.shell{max-width:1600px;margin:auto;padding:22px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start}.sidebar,.topbar,.section,.hero{border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(20px);box-shadow:var(--shadow);border-radius:22px}.sidebar{position:sticky;top:22px;max-height:calc(100vh - 44px);overflow:auto;padding:17px 12px;scrollbar-width:thin}.brand{display:flex;align-items:center;gap:12px;padding:5px 9px 20px;direction:ltr}.mark{width:45px;height:45px;background:linear-gradient(145deg,#9ab7ad,#4c7971);border-radius:14px;display:grid;place-items:center;border:1px solid #ffffff55;font-size:22px}.brand strong{font-size:19px;letter-spacing:1.5px;display:block;line-height:1.3}.brand small,.eyebrow{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);direction:ltr;display:block}.side-caption{font-size:11px;color:var(--muted);padding:8px 12px}.sidebar nav{display:grid;gap:3px}.sidebar a{display:flex;align-items:center;gap:10px;padding:9px 10px;border:1px solid transparent;border-radius:10px;font-size:12px;transition:.2s}.sidebar a:hover,.sidebar a.active{background:#a7c7e725;border-color:#ffffff22}.sidebar a.active{box-shadow:inset -3px 0 var(--pink)}.nav-icon{font-size:17px;width:20px;text-align:center;color:var(--sky)}.sidebar a small{margin-inline-start:auto;color:var(--muted);font-size:10px}.side-footer{border-top:1px solid var(--line);margin-top:18px;padding:13px 8px;color:var(--muted);font-size:11px}.topbar{display:flex;justify-content:space-between;align-items:center;padding:13px 19px;margin-bottom:20px;position:sticky;top:12px;z-index:4;background:#284b56d9}.topbar-title{font-size:13px;font-weight:bold}.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.topbar button{font-size:12px;padding:7px 12px}.mobile-menu{display:none}.hero{position:relative;overflow:hidden;padding:42px 35px 32px;min-height:350px;background:linear-gradient(115deg,#dce8e6eb,#a8c9d4d9 55%,#7dacaeb0);color:#233e47;margin-bottom:24px}.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff80;border-radius:50%;left:-160px;bottom:-220px;box-shadow:0 0 0 25px #ffffff14,0 0 0 65px #ffffff13,0 0 0 100px #ffffff0c;pointer-events:none}.hero .eyebrow{color:#385a65}.hero h1{font-size:clamp(34px,5vw,64px);margin:10px 0 0;line-height:1.3;letter-spacing:-1.6px}.hero .subtitle{font-size:clamp(17px,2vw,24px);margin:10px 0;color:#456e70}.hero p{max-width:650px;font-size:14px}.hero-brand{position:absolute;left:32px;top:32px;direction:ltr;font-weight:bold;font-size:13px;letter-spacing:2px}.hero-bottom{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #44666f45;background:#ffffff45;padding:5px 13px;border-radius:999px;font-size:11px}.dot{width:7px;height:7px;background:#5e8b7e;border-radius:50%}.hero button{color:white;background:#3e706b}.section{padding:25px;margin-bottom:22px;overflow:hidden;scroll-margin-top:12px;animation:appear .65s ease both}.section-head{display:flex;gap:15px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:23px}.section-no{display:grid;place-items:center;width:48px;height:48px;flex:none;background:#a7c7e71c;border:1px solid var(--line);border-radius:14px;font-size:20px;font-weight:bold;direction:ltr;color:#d8ebf5}.section-head h2{font-size:clamp(18px,2.3vw,25px);margin:4px 0;line-height:1.5}.section-head .eyebrow{text-align:right}.kpi-grid,.finance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 25px}.kpi{background:linear-gradient(150deg,#e1f0ed22,#c0d8df08);border:1px solid var(--line);border-radius:16px;padding:17px 13px;min-width:0;transition:transform .25s,border .25s}.kpi:hover{transform:translateY(-4px);border-color:#f1f5f477}.kpi .eyebrow{text-align:right;font-size:9px;letter-spacing:1px}.kpi-label{color:var(--muted);font-size:12px;margin:6px 0}.number{font-size:clamp(21px,2.5vw,31px);font-weight:bold;direction:ltr;text-align:right;line-height:1.4;font-variant-numeric:tabular-nums;white-space:nowrap}.number small{font-size:12px;font-weight:normal;color:var(--muted)}.kpi-line{height:3px;border-radius:4px;background:linear-gradient(90deg,var(--sky),var(--sage));width:45%;margin-top:14px}.kpi:nth-child(3n) .kpi-line{background:var(--pink)}.finance-grid .kpi h3{font-size:12px;font-weight:normal}.finance-grid .total{background:linear-gradient(135deg,#5e8b7eaa,#5e8b7e44);border-color:#a4d0c7}.prose{color:var(--text)}.prose h2{font-size:19px;margin:26px 0 12px;padding-top:15px;border-top:1px solid var(--line);color:#e7f4f1}.prose h3{font-size:16px;margin:22px 0 7px;color:#c9e3eb}.prose p{margin:9px 0 13px}.prose ul,.prose ol{padding-inline-start:25px;margin:8px 0 18px}.prose li{padding:2px 0}.prose li::marker{color:var(--sky)}.prose strong{color:#fff}.prose blockquote,.notice{margin:15px 0;padding:13px 16px;background:#f8aeb714;border:1px solid #f8aeb737;border-inline-start:3px solid var(--pink);border-radius:12px;font-size:13px}.metric-value{font-size:30px;color:#d5e9f5;font-weight:bold;line-height:1.5}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px;margin:15px 0 20px}table{width:100%;border-collapse:collapse;min-width:540px;font-size:13px;text-align:right}th{background:#a7c7e71b;color:#e7f2f7;font-weight:bold;white-space:nowrap}td,th{padding:12px 14px;border-bottom:1px solid #ffffff17}tr:last-child td{border-bottom:0}tbody tr:hover{background:#ffffff0c}td:first-child{font-weight:bold}td{font-variant-numeric:tabular-nums}.filterbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0}.filterbar label{font-size:12px;display:flex;align-items:center;gap:9px}.filterbar input,input:not([type=file]){color:var(--text);background:#f1f5f40c;border:1px solid var(--line);border-radius:9px;padding:8px 11px;min-width:0}input::placeholder{color:var(--muted)}.muted{color:var(--muted);font-size:12px}.chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 20px}.chart{padding:18px;border:1px solid var(--line);background:#d9e8e80a;border-radius:16px}.chart h3{margin:0 0 15px;font-size:15px}.bar-row{margin:14px 0}.bar-label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px}.bar-label strong{white-space:nowrap;font-size:13px}.track{height:10px;background:#ffffff16;border-radius:20px;margin-top:7px;overflow:hidden}.track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#5e8b7e,#a7c7e7);border-radius:20px;transition:width 1.1s cubic-bezier(.2,.75,.2,1)}.bar-row:nth-child(3) i{background:linear-gradient(90deg,#719da7,#f8aeb7)}.bar-row:nth-child(4) i{background:#a7c7e7}.seen .track i{width:var(--w)}.distribution{display:flex;align-items:center;justify-content:center;gap:35px;flex-wrap:wrap;padding:15px 5px 25px}.donut{width:220px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#5e8b7e 0 75.41%,#a7c7e7 75.41% 94.77%,#f8aeb7 94.77% 100%);display:grid;place-items:center;box-shadow:0 10px 30px #102c3440;transform:rotate(-90deg)}.donut>div{background:#345762;border:1px solid #ffffff33;width:73%;height:73%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(90deg)}.donut strong{font-size:25px;line-height:1.5}.donut small{font-size:11px;color:#dce9e8}.legend{min-width:240px}.legend div{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.legend i{width:12px;height:12px;border-radius:4px}.legend strong{margin-inline-start:auto;direction:ltr}.tool-panel{padding:16px;border:1px solid var(--line);border-radius:16px;background:#c8dfe610;margin-bottom:20px}.tool-head{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.tool-head h3{margin:4px 0}.tool-head p{font-size:12px;color:var(--muted);margin:0}.tool-panel table{min-width:900px}.tool-panel input{width:100%;min-width:65px!important;font-size:12px;padding:6px!important}.tool-panel td{padding:7px}.tool-panel input[type=date]{min-width:115px!important;color-scheme:dark}.tool-panel input[data-key=ad]{min-width:110px!important}.remove{padding:4px 8px;background:#f8aeb726}.tracker-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tracker-summary div{padding:12px;border:1px solid var(--line);border-radius:10px;font-size:11px;color:var(--muted)}.tracker-summary b{display:block;font-size:18px;color:var(--text);direction:ltr;text-align:right}.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.upload{border:1px dashed #e3f2f399;border-radius:15px;background:#c4e1e60d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:170px;cursor:pointer;padding:15px;text-align:center}.upload-icon{font-size:28px;color:var(--sky)}.upload span:not(.upload-icon){font-size:11px;color:var(--muted)}.upload input{max-width:100%;font-size:11px}.upload img{max-width:100%;border-radius:8px}.footer{padding:15px;text-align:center;color:var(--muted);font-size:11px}.reading-progress{position:fixed;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--sky),var(--pink));width:0;z-index:10}.light{--text:#273f47;--muted:#49676e;--line:#365e6729;--glass:#f1f5f4b5}.light .veil{background:#e3eeee90}.light .topbar{background:#e4eeedeb}.light .prose strong,.light .prose h2,.light .prose h3,.light .metric-value,.light th,.light .section-no{color:#294a52}.light .sidebar a.active{background:#5e8b7e25}.light .nav-icon{color:#4c7771}.light .donut>div{background:#e2efed}.light .donut small{color:#49676e}.light button{color:#fff}.light button.ghost{color:#273f47}.light .tool-panel input[type=date]{color-scheme:light}.light .upload-icon{color:#5e8b7e}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media(max-width:1150px){.shell{grid-template-columns:210px minmax(0,1fr);gap:14px;padding:14px}.kpi-grid,.finance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:780px){.shell{display:block;padding:10px}.sidebar{display:none;position:fixed;top:65px;right:10px;left:10px;z-index:8;max-height:80vh;background:#294c56f5}.light .sidebar{background:#e6efedf5}.sidebar.open{display:block}.mobile-menu{display:inline-block}.topbar{top:8px;padding:10px;gap:8px}.topbar-title{display:none}.hero{padding:35px 21px 22px;min-height:0}.hero-brand{position:static;margin-bottom:12px}.section{padding:16px;border-radius:16px}.chart-grid{grid-template-columns:1fr}.kpi-grid,.finance-grid{gap:8px}.kpi{padding:13px 10px}.number{font-size:23px}.filterbar label{flex-wrap:wrap}.tracker-summary{grid-template-columns:repeat(2,1fr)}.evidence-grid{grid-template-columns:1fr}.section-head{gap:9px}.section-no{width:38px;height:38px;font-size:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.track i{width:var(--w)}}@media print{body{background:#fff;color:#21383e;font-size:11px}.shell{display:block;padding:0;max-width:none}.sidebar,.topbar,.landscape,.veil,.reading-progress,.filterbar,.actions,.upload input,.hero button,.remove{display:none!important}.section,.hero{background:white!important;border:1px solid #cdd9d8;box-shadow:none;backdrop-filter:none;animation:none;break-inside:auto;color:#21383e;margin:0 0 12px;padding:16px}.hero{min-height:0}.prose,.prose strong,.prose h2,.prose h3,.metric-value,.eyebrow,.muted,.number small,.kpi-label,.section-no,.bar-label,.tracker-summary b,.tracker-summary div,.tool-head p,th,td{color:#21383e!important}.table-wrap{overflow:visible}table{min-width:0!important;font-size:9px}td,th{padding:6px}.chart,.kpi,.distribution,.section-head{break-inside:avoid}.kpi-grid,.finance-grid{grid-template-columns:repeat(4,1fr)}.track i{width:var(--w)!important}.donut>div{background:#fff;color:#21383e}.donut small{color:#21383e}.legend{color:#21383e}.number{font-size:20px}.tool-panel input{color:#21383e!important;min-width:0!important;width:100%}.tool-panel{padding:5px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style><style>:root{--text:#f4faf9;--muted:#c3d8d8;--glass:rgba(150,189,190,.13);--line:#e6ffff26;--sage:#77a99a;--sky:#a7c7e7;--pink:#f8aeb7;--shadow:0 20px 65px #071f2c55}body{background:#203e48;font-family:'Segoe UI',Tahoma,Arial,sans-serif;font-size:15px;line-height:1.8;overflow-x:hidden}body:not(.light) .veil{background:linear-gradient(135deg,#25424a90,#132c37ce 70%,#244d53b0)}.landscape{z-index:-4;animation:landDrift 25s ease-in-out infinite alternate;transform:scale(1.05)}.veil{z-index:-3}#atmosphere,.aurora{position:fixed;inset:0;pointer-events:none;width:100%;height:100%;z-index:-1}.aurora{z-index:-2;background:radial-gradient(ellipse at 15% 20%,#a7c7e744,transparent 45%),radial-gradient(ellipse at 85% 70%,#78b49f44,transparent 50%),radial-gradient(ellipse at 30% 90%,#f8aeb72b,transparent 45%);animation:aurora 16s ease-in-out infinite alternate;filter:blur(30px)}@keyframes aurora{to{transform:translate(-4%,5%) scale(1.15) rotate(6deg)}}@keyframes landDrift{to{transform:scale(1.17) translateX(-2%)}}.shell{max-width:1680px;grid-template-columns:238px minmax(0,1fr);gap:24px;padding:22px;position:relative}.sidebar{padding:20px 13px;border-radius:25px;background:#25454d75;backdrop-filter:blur(30px);top:22px}.brand{padding-bottom:25px}.mark{font-weight:900;background:linear-gradient(140deg,#b5d0be,#5e8b7e);box-shadow:0 8px 26px #a8e0ca29}.sidebar nav a{margin:4px 0;padding:10px 9px;position:relative;transition:all .35s cubic-bezier(.2,.7,.2,1)}.sidebar nav a:hover{transform:translateX(-4px);background:#ffffff18}.sidebar nav a.active{background:linear-gradient(90deg,#5e8b7e35,#a7c7e721);box-shadow:inset -3px 0 #a7c7e7}.topbar{border-radius:19px;top:12px;z-index:6;background:#24454fbb;padding:12px 16px;backdrop-filter:blur(25px)}.topbar-title{font-weight:600;font-size:14px}.topbar-title small{font-size:10px;color:var(--muted);font-weight:400;letter-spacing:1px}.live-dot,.tagline i,.data-label i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#a5d4b9;box-shadow:0 0 0 0 #a5d4b988;animation:pulse 2s infinite;margin-inline-end:6px}@keyframes pulse{70%{box-shadow:0 0 0 9px #a5d4b900}100%{box-shadow:0 0 0 0 #a5d4b900}}button{transition:transform .3s,background .3s,box-shadow .3s;position:relative;overflow:hidden}button:hover{box-shadow:0 8px 24px #061f3340;transform:translateY(-3px)}button:active{transform:scale(.97)}.primary{background:linear-gradient(125deg,#a7c7e7,#8cb4a6);color:#19343d!important;border:1px solid #f1f5f48a;font-weight:700;padding:12px 20px;box-shadow:0 9px 35px #a7c7e729}.hero{min-height:460px;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;overflow:hidden;position:relative;padding:44px 38px 50px;margin:17px 0 26px;background:linear-gradient(125deg,#c0d8d923,#2f596675 65%,#a7c7e718);border-radius:30px;isolation:isolate}.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 25%,#d8ece94c,transparent 40%),linear-gradient(130deg,transparent 35%,#ffffff12 50%,transparent 65%);z-index:-1;animation:heroLight 8s infinite alternate}@keyframes heroLight{to{transform:scale(1.3) translateX(10%)}}.hero-copy{z-index:2}.tagline{font-size:10px;letter-spacing:2px;direction:ltr;text-align:right;color:var(--muted);font-weight:700}.hero h1{font-size:clamp(43px,6vw,85px);line-height:1.16;letter-spacing:-3px;margin:24px 0 14px;animation:headline .9s cubic-bezier(.2,.8,.2,1) both}.hero h1 em{font-style:normal;color:#b3d4ca}.hero p{font-size:17px;max-width:410px;margin-bottom:25px;line-height:1.85}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.hero-meta span,.data-label{font-size:11px;padding:5px 10px;border:1px solid var(--line);border-radius:30px;color:var(--muted)}.hero-index{position:absolute;bottom:13px;left:25px;font-size:9px;letter-spacing:2px;color:var(--muted);direction:ltr}.hero-art{height:345px;position:relative;display:grid;place-items:center;direction:ltr;perspective:1000px}.orbit{position:absolute;width:280px;height:280px;border-radius:50%;border:1px solid #c4e7e685;box-shadow:inset 0 0 25px #b4e6da15,0 0 30px #b4e6da19;animation:orbit 12s linear infinite;transform-style:preserve-3d}.orbit:after{content:'';width:10px;height:10px;position:absolute;top:22px;left:55px;background:#d4e8de;border-radius:50%;box-shadow:0 0 16px #e1fff7}.o2{width:320px;height:320px;border-style:dashed;animation-duration:23s;animation-direction:reverse;opacity:.5}.o3{width:246px;height:246px;animation:orbit2 14s linear infinite;border-color:#f8aeb77a}.orb-core{height:208px;width:208px;border-radius:50%;background:radial-gradient(circle at 28% 20%,#d7f1e76b,#527f846b 45%,#153741a3 80%);border:1px solid #e6fff7a6;box-shadow:inset 0 0 35px #e8fff326,0 0 65px #a7c7e730;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:orbBreathe 5s infinite alternate}.orb-core span,.float-card span{font-size:9px;letter-spacing:1.2px;color:#d2e5e4}.orb-core strong{font-size:37px;line-height:1.4;font-variant-numeric:tabular-nums}.orb-core small,.float-card small{font-size:11px;color:#d2e5e4}.float-card{position:absolute;min-width:125px;display:flex;flex-direction:column;padding:12px 16px;border:1px solid #e6ffff55;background:#4165709c;backdrop-filter:blur(14px);border-radius:17px;box-shadow:0 18px 35px #102c3455;animation:float 4s ease-in-out infinite alternate}.float-card b{font-size:25px;line-height:1.4}.f1{top:12px;right:0}.f2{bottom:23px;left:0;animation-delay:-2s}.f3{bottom:0;right:4px;animation-delay:-1s}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes orbit2{from{transform:rotateX(57deg) rotate(0)}to{transform:rotateX(57deg) rotate(360deg)}}@keyframes orbBreathe{to{transform:scale(1.04);box-shadow:inset 0 0 45px #e8fff344,0 0 85px #a7c7e74a}}@keyframes float{to{transform:translateY(-12px) rotate(2deg)}}@keyframes headline{from{opacity:0;transform:translateY(25px);filter:blur(9px)}to{opacity:1;transform:none;filter:none}}.overview-heading,.viz-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.overview h2{font-size:28px;margin:4px 0 15px}.glass,.text-module{border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#d2e8e31c,#9fbfc615);backdrop-filter:blur(18px);box-shadow:var(--shadow)}.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.quick{position:relative;text-align:right;min-height:155px;padding:18px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;isolation:isolate;overflow:hidden}.quick>span{font-size:9px;letter-spacing:1px;color:var(--muted);direction:ltr}.quick strong{font-size:clamp(24px,3vw,39px);line-height:1.5;direction:ltr;font-variant-numeric:tabular-nums}.quick small{font-size:11px;color:var(--muted)}.quick small b{color:var(--sky)}.mini-bars{position:absolute;bottom:0;left:6px;width:43px;height:50px;display:flex;gap:4px;align-items:flex-end;opacity:.35;z-index:-1}.mini-bars i{height:var(--h);width:8px;background:linear-gradient(#b8d9cd,#5e8b7e);border-radius:4px 4px 0 0;transform-origin:bottom;animation:barEnter 1.2s .3s both}.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}.viz{padding:20px;min-width:0}.viz h3{font-size:19px;margin:3px 0}.viz-head button{font-size:11px;white-space:nowrap}.interactive-ring{height:220px;width:220px;margin:10px auto;position:relative;direction:ltr}.interactive-ring svg{width:100%;height:100%;overflow:visible}.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}.ring-label strong{font-size:25px;line-height:1.5}.ring-label small{font-size:11px;color:var(--muted)}.ring-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:5px}.ring-legend button{background:transparent;padding:5px 9px;font-size:11px}.ring-legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:5px}.seg{display:flex;padding:4px;border-radius:12px;background:#0d29362f;margin:22px 0;gap:4px}.seg button{background:none;flex:1;border:0;padding:8px;font-size:12px}.seg button.active{background:#a7c7e740;box-shadow:0 3px 12px #142d3950}.dynamic-bars{height:190px;display:flex;align-items:stretch;justify-content:center;gap:30px;padding:12px 12px 0;direction:ltr;background:repeating-linear-gradient(to top,transparent 0 43px,var(--line) 44px,transparent 45px);border-bottom:1px solid var(--line)}.colbar{flex:1;max-width:125px;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;min-width:0}.colbar i{display:block;height:var(--h);background:linear-gradient(0deg,#5e8b7e,#b2d1ca);border:1px solid #e1fff84f;border-radius:10px 10px 0 0;box-shadow:0 0 25px #a7c7e721;transform-origin:bottom;animation:barEnter .95s cubic-bezier(.16,1,.3,1) both}.colbar:nth-child(2) i{background:linear-gradient(0deg,#628fa4,#a7c7e7);animation-delay:.12s}.colbar strong{font-size:17px;margin-bottom:3px}.colbar small{font-size:10px;line-height:1.2;margin:5px 0;overflow-wrap:anywhere}.chart-note{padding:10px 13px;margin-top:14px;background:#9ec7bb14;border:1px solid var(--line);border-radius:12px;font-size:12px;color:var(--muted)}.decision{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px;margin:15px 0}.decision h3{margin:5px 0}.decision p{margin:0;color:var(--muted);font-size:13px}.section{padding:28px;border-radius:27px;background:linear-gradient(145deg,#b4d4d323,#a4c7cf0d);animation:none!important;margin:18px 0}.section-head{margin-bottom:22px}.section-no{border-radius:15px;background:linear-gradient(135deg,#a7c7e737,#5e8b7e33);width:60px;height:60px;font-size:23px}.section-head h2{font-size:clamp(20px,3vw,30px);line-height:1.5}.prose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.text-module{padding:18px;box-shadow:none;min-width:0;overflow:hidden}.text-module:has(table),.text-module:has(.filterbar),.text-module:has(blockquote){grid-column:1/-1}.text-module h2,.text-module h3{margin-top:0!important;font-size:17px!important}.text-module p{margin:7px 0}.kpi,.chart,.finance-grid .kpi,.tool-panel{border-radius:19px;background:linear-gradient(140deg,#e4f5f123,#b0d1d40d);box-shadow:0 10px 30px #16313f20}.kpi{min-width:0}.number{font-variant-numeric:tabular-nums;font-size:clamp(22px,3vw,34px)}.kpi:hover,.text-module:hover{border-color:#b8d5d56b}.track i{box-shadow:0 0 15px #a7c7e74f;transform-origin:right;animation:barEnter 1.1s both}.calculator,.workflow{padding:20px;margin:18px 0}.calc-fields,.calc-out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.calc-fields label{font-size:12px}.calc-fields input{width:100%;display:block;margin-top:5px;background:#b2cdd326;border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--text);direction:ltr}.calc-out>div{border:1px solid var(--line);padding:12px;border-radius:12px;background:#a7c7e712}.calc-out small{font-size:11px;display:block;color:var(--muted)}.calc-out b{font-size:23px;direction:ltr;display:inline-block}.journey{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;direction:ltr}.journey button{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:10px;background:#a7c7e715;padding:10px 4px;white-space:normal}.journey button b{font-size:17px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#a7c7e728}.journey button.active{background:#5e8b7e8c}.page-in{animation:pageIn .65s cubic-bezier(.16,1,.3,1) both}@keyframes pageIn{from{opacity:0;transform:translateY(23px) scale(.986);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}@keyframes barEnter{from{transform:scaleY(.03);opacity:.25}to{transform:scaleY(1);opacity:1}}.reveal-ready .reveal{opacity:0;transform:translateY(24px);filter:blur(4px);transition:opacity .7s,transform .7s cubic-bezier(.2,.75,.2,1),filter .7s;transition-delay:var(--delay,0ms)}.reveal-ready .reveal.revealed{opacity:1;transform:none;filter:none}.hidden-page{display:none!important}.deck-control{display:none;position:fixed;z-index:15;bottom:16px;left:50%;transform:translateX(-50%);align-items:center;gap:12px;background:#284b56e8;border:1px solid #ffffff44;backdrop-filter:blur(24px);padding:12px;border-radius:20px;box-shadow:0 12px 50px #0d283d88;direction:rtl;max-width:95vw;color:#fff}.deck-control span{font-size:12px;white-space:nowrap;direction:ltr}.deck-track{width:100px;height:4px;background:#ffffff25;border-radius:5px;overflow:hidden}.deck-track i{height:100%;display:block;background:#a7c7e7;transition:width .35s}.deck .deck-control{display:flex}.deck .sidebar,.deck .topbar,.deck .footer{display:none}.deck .shell{display:block;max-width:1400px;padding:20px 28px 100px}.deck .hero{min-height:75vh}.deck .section{min-height:70vh}.deck .overview{display:none!important}#intro{position:fixed;inset:0;z-index:99;background:radial-gradient(ellipse at 50% 45%,#658e92,#203d46 65%);display:grid;place-items:center;animation:introOut .75s 1.15s forwards;pointer-events:none;color:#f1f5f4}.intro-inner{text-align:center;direction:ltr;letter-spacing:5px;font-size:24px;animation:headline .8s both}.intro-logo{font-size:86px;font-weight:900;line-height:1.2;letter-spacing:-8px}.intro-logo span{color:#a7c7e7}.intro-inner small{font-size:10px;letter-spacing:3px}.intro-inner i{display:block;width:130px;height:2px;margin:20px auto;background:#a7c7e7;animation:load 1.1s both;transform-origin:left}@keyframes load{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes introOut{to{opacity:0;visibility:hidden;transform:scale(1.04)}}#toast{position:fixed;bottom:22px;right:20px;z-index:30;background:#2b4d54;color:#fff;border:1px solid #e1ffff44;border-radius:13px;padding:12px 18px;opacity:0;transform:translateY(15px);transition:.25s;pointer-events:none}#toast.show{opacity:1;transform:none}.motion-off *, .motion-off *:before,.motion-off *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion-off #intro{display:none}.motion-off .reveal{opacity:1;transform:none;filter:none}.light .sidebar,.light .topbar{background:#e4eeedc9}.light .hero h1 em{color:#47776c}.light .hero-art{color:#fff}.light .glass,.light .text-module,.light .section{background:#f1f5f4b0}.light .quick{color:#294a52}.light .chart-note{color:#395b60}.light .seg button,.light .ring-legend button{color:#294a52}.light .tagline i{background:#5e8b7e}.light .deck-control button{color:white}.light .journey button{color:#294a52}.light .hero{background:#f1f5f49c}.light .calc-fields input{color:#294a52}.light .hero-copy{color:#294a52}.light .decision{color:#294a52}.light .topbar-title{color:#294a52}
+@media(max-width:1200px){.shell{grid-template-columns:205px minmax(0,1fr);gap:14px;padding:13px}.hero{padding:30px 25px}.hero-art{transform:scale(.88)}.topbar .actions{gap:5px}.topbar button{padding:7px 9px;font-size:12px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick{min-height:125px}}@media(max-width:850px){.shell{display:block;padding:10px}.sidebar{display:none;position:fixed;top:65px;right:10px;left:10px;z-index:10;max-height:80vh;background:#294c56f5}.sidebar.open{display:block}.mobile-menu{display:inline-block}.hero{grid-template-columns:1fr;padding:25px;min-height:0}.hero-art{height:315px;transform:scale(.87);margin:-10px 0}.hero h1{font-size:58px}.topbar-title{display:none}.topbar{justify-content:space-between}.topbar .actions{flex-wrap:wrap;justify-content:flex-end}.insight-grid,.prose{grid-template-columns:1fr}.section{padding:17px}.journey{grid-template-columns:repeat(3,1fr)}.deck .shell{padding:12px 12px 100px}}@media(max-width:460px){.hero h1{font-size:48px}.hero-art{transform:scale(.76);margin:-32px -15px}.quick{padding:12px;min-height:118px}.quick strong{font-size:27px}.quick>span{font-size:8px}.overview-heading{align-items:flex-start}.overview h2{font-size:22px}.data-label{font-size:9px}.decision{flex-direction:column;align-items:flex-start}.calc-fields,.calc-out{grid-template-columns:1fr}.topbar #print{display:none}.deck-track{display:none}.deck-control{gap:5px}.section-no{width:44px;height:44px}.hero-meta span{font-size:10px}}@media(prefers-reduced-motion:reduce){#intro{display:none}.reveal-ready .reveal{opacity:1;transform:none;filter:none}}@media print{#intro,#atmosphere,.aurora,.deck-control,#toast,.hero-art,.hero-actions,.overview,.calculator,.workflow{display:none!important}.hidden-page{display:block!important}.reveal-ready .reveal{opacity:1!important;transform:none!important;filter:none!important}.prose{display:block}.text-module{background:white!important;box-shadow:none;backdrop-filter:none;border:0;padding:6px}.hero{display:block;background:white!important;min-height:0}.hero h1,.hero h1 em,.hero p{color:#294a52}.section{box-shadow:none;background:white!important}.deck .shell{padding:0}}
+.quick,.viz,.kpi{position:relative;isolation:isolate;overflow:hidden}.glint:after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(250px circle at var(--mx) var(--my),#e5fff026,transparent 75%);z-index:-1}.deck button:disabled{opacity:.35;cursor:default}.topbar .actions button{white-space:nowrap}
+.hero{color:var(--text)}.hero .primary{background:linear-gradient(125deg,#b9d9ed,#a5cbbc);color:#19343d!important}.hero .ghost{background:#c0e0e31c;color:var(--text)}.hero p{color:var(--muted)}.hero:after{opacity:.28}.orb-core strong,.float-card b{color:#f4faf9}.hero-copy h1{color:var(--text)}.light .hero .ghost{color:#294a52}.light .hero-copy h1{color:#294a52}.light .hero p{color:#395b60}.ring-legend button[aria-pressed=true]{border-color:#a7c7e7;background:#a7c7e72a}.light .hero-art .orb-core strong,.light .hero-art .float-card b{color:#f4faf9}@media print{.hero-copy h1,.hero p{color:#294a52!important}}
+</style></head><body><canvas aria-hidden="true" id="atmosphere"></canvas><div aria-hidden="true" class="aurora"></div><div aria-hidden="true" id="intro"><div class="intro-inner"><div class="intro-logo">J<span>.</span></div><div>JINNY ADV</div><small>PERFORMANCE INTELLIGENCE</small><i></i></div></div><svg aria-hidden="true" class="landscape" preserveaspectratio="xMidYMid slice" viewbox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="sky" x2="0" y2="1"><stop stop-color="#efdfd4"></stop><stop offset=".5" stop-color="#aec6cf"></stop><stop offset="1" stop-color="#71959e"></stop></lineargradient><lineargradient id="lake" x2="0" y2="1"><stop stop-color="#a7c6cb"></stop><stop offset="1" stop-color="#426f79"></stop></lineargradient><filter id="mist"><fegaussianblur stddeviation="22"></fegaussianblur></filter><lineargradient id="mount" x2="0" y2="1"><stop stop-color="#809fa6"></stop><stop offset="1" stop-color="#355e66"></stop></lineargradient></defs><path d="M0 0h1600v1000H0z" fill="url(#sky)"></path><circle cx="1220" cy="180" fill="#f7eee2" filter="url(#mist)" opacity=".65" r="95"></circle><path d="M0 560 160 415 320 460 530 244 710 422 870 250 1030 412 1210 205 1400 400 1600 290V680H0Z" fill="#a9bec5"></path><path d="M0 600 225 470 410 510 620 322 780 470 1020 345 1190 470 1460 195 1600 290V700H0Z" fill="#8ba8b1"></path><path d="M0 550 220 350 415 530 580 490 710 630 940 600 1130 440 1300 365 1510 120 1600 170V750H0Z" fill="url(#mount)"></path><path d="M0 430 140 490 330 560 510 620 700 675 920 645 1130 570 1340 420 1600 340V800H0Z" fill="#416c73"></path><path d="M0 650 Q400 615 800 690 T1600 645 V1000H0Z" fill="url(#lake)"></path><g fill="none" opacity=".27" stroke="#e5eeee" stroke-width="2"><path d="M40 735q300 10 640 0t600 0M300 775q260 -8 650 0t500 0M0 820q300 12 650 0t950 0M160 890q300 -12 660 0t640 0M0 945q500 20 1000 0"></path></g><g fill="#e6eeeb" filter="url(#mist)" opacity=".45"><ellipse cx="430" cy="595" rx="450" ry="42"></ellipse><ellipse cx="1100" cy="650" rx="500" ry="29"></ellipse></g></svg><div class="veil"></div><div class="reading-progress"></div><div class="shell"><aside class="sidebar"><div class="brand"><div class="mark">✳</div><div><strong>JINNY ADV</strong><small>PERFORMANCE STUDIO</small></div></div><div class="side-caption">محتويات التقرير</div><nav><a class="active" data-nav="home" href="#home"><span class="nav-icon">⌂</span><span>الرئيسية</span><small>00</small></a><a data-nav="s1" href="#s1"><span class="nav-icon">◈</span><span>الملخص التنفيذي</span><small>01</small></a><a data-nav="s2" href="#s2"><span class="nav-icon">◉</span><span>الحساب المالي</span><small>02</small></a><a data-nav="s3" href="#s3"><span class="nav-icon">▦</span><span>مجموعات الإعلانات</span><small>03</small></a><a data-nav="s4" href="#s4"><span class="nav-icon">▤</span><span>أداء الإعلانات</span><small>04</small></a><a data-nav="s5" href="#s5"><span class="nav-icon">⌁</span><span>مؤشرات الأداء</span><small>05</small></a><a data-nav="s6" href="#s6"><span class="nav-icon">◔</span><span>توزيع الإنفاق</span><small>06</small></a><a data-nav="s7" href="#s7"><span class="nav-icon">▣</span><span>الميزانيات اليومية</span><small>07</small></a><a data-nav="s8" href="#s8"><span class="nav-icon">✧</span><span>الاستنتاجات</span><small>08</small></a><a data-nav="s9" href="#s9"><span class="nav-icon">↗</span><span>خطة التحسين</span><small>09</small></a><a data-nav="s10" href="#s10"><span class="nav-icon">✓</span><span>متابعة المبيعات</span><small>10</small></a><a data-nav="s11" href="#s11"><span class="nav-icon">≋</span><span>المؤشرات القادمة</span><small>11</small></a><a data-nav="s12" href="#s12"><span class="nav-icon">▧</span><span>الأدلة المصوّرة</span><small>12</small></a><a data-nav="s13" href="#s13"><span class="nav-icon">◎</span><span>الخلاصة النهائية</span><small>13</small></a></nav><div class="side-footer">الجزار · كفر الزيات<br/>Facebook &amp; Instagram<br/>الفترة غير محددة في المصدر</div></aside><main><header class="topbar"><button class="mobile-menu ghost" id="menu">☰ الأقسام</button><div class="topbar-title"><span class="live-dot"></span> <span id="crumb">لوحة الأداء</span><small> / EL GAZZAR</small></div><div class="actions"><button class="ghost" id="mode">▤ التقرير الكامل</button><button class="ghost" id="present">▷ عرض</button><button class="ghost" id="motion" title="إيقاف الحركة">◉</button><button class="ghost" id="theme">☀ فاتح</button><button id="print">طباعة / PDF</button></div></header><div class="hero" id="home"><div class="hero-copy"><div class="tagline"><i></i> JINNY ADV / INTELLIGENCE STUDIO</div><h1>كل رقم.<br/><em>وراه فرصة.</em></h1><p>تقرير الأداء الإعلاني للجزار – كفر الزيات. من قراءة البيانات إلى قرارات النمو.</p><div class="hero-actions"><button class="primary" id="explore">استكشف الأداء <span>↙</span></button><button class="ghost" id="presentHero">▷ عرض تقديمي</button></div><div class="hero-meta"><span>Meta Ads</span><span>Facebook &amp; Instagram</span><span>13 فصلًا</span></div></div><div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="orb-core"><span>MEDIA INVESTMENT</span><strong data-count="7244.98">7,244.98</strong><small>EGP · صافي الإنفاق</small></div><div class="float-card f1"><span>CONVERSATIONS</span><b>285</b><small>محادثة</small></div><div class="float-card f2"><span>IMPRESSIONS</span><b>118,225</b><small>ظهور</small></div><div class="float-card f3"><span>ENGAGEMENT</span><b>970</b><small>تفاعل</small></div></div><div class="hero-index">01 — 13 / PERFORMANCE REPORT</div></div><section class="overview" id="overview"><div class="overview-heading"><div><div class="eyebrow">THE BIG PICTURE / 01</div><h2>الأداء في لمحة</h2></div><span class="data-label"><i></i> بيانات التقرير المرفق</span></div><div class="quick-grid"><button class="quick glass" data-go="s3"><span>SALES CONVERSATIONS</span><strong data-count="285">285</strong><small>محادثات المبيعات <b>↗</b></small><div class="mini-bars"><i style="--h:85%"></i><i style="--h:100%"></i></div></button><button class="quick glass" data-go="s5"><span>COST / CONVERSATION</span><strong data-count="19.17">19.17</strong><small>جنيه / متوسط موزون <b>↗</b></small><div class="mini-bars"><i style="--h:81%"></i><i style="--h:100%"></i></div></button><button class="quick glass" data-go="s6"><span>ENGAGEMENT</span><strong data-count="970">970</strong><small>تفاعل <b>↗</b></small><div class="mini-bars"><i style="--h:74%"></i><i style="--h:100%"></i><i style="--h:40%"></i></div></button><button class="quick glass" data-go="s2"><span>TOTAL PAYABLE</span><strong data-count="9708.27">9,708.27</strong><small>جنيه شامل الرسوم <b>↗</b></small><div class="mini-bars"><i style="--h:100%"></i><i style="--h:14%"></i><i style="--h:20%"></i></div></button></div><div class="insight-grid"><div class="glass viz"><div class="viz-head"><div><div class="eyebrow">BUDGET ALLOCATION</div><h3>أين ذهب الإنفاق؟</h3></div><button class="ghost" data-go="s6">التفاصيل ↗</button></div><div class="interactive-ring"><svg aria-label="توزيع الإنفاق" role="img" viewbox="0 0 220 220"><circle cx="110" cy="110" fill="none" r="88" stroke="var(--line)" stroke-width="24"></circle><g id="ringSegments" transform="rotate(-90 110 110)"></g></svg><div class="ring-label"><small id="ringName">إجمالي الصرف</small><strong id="ringVal">7,244.98</strong><small>EGP</small></div></div><div class="ring-legend" id="ringLegend"></div></div><div class="glass viz"><div class="viz-head"><div><div class="eyebrow">CAMPAIGN COMPARISON</div><h3>مقارنة حملات المبيعات</h3></div><button class="ghost" data-go="s3">التفاصيل ↗</button></div><div class="seg" id="chartTabs"><button class="active" data-chart="conversations">المحادثات</button><button data-chart="cost">التكلفة</button><button data-chart="spend">الإنفاق</button></div><div class="dynamic-bars" id="dynamicBars"></div><div class="chart-note" id="chartNote"></div></div></div><div class="glass decision"><div><div class="eyebrow">NEXT MOVE / STRATEGY</div><h3>الفرصة القادمة: من المحادثات إلى الطلبات.</h3><p>اختبار form_3 ومراجعة جودة العملاء قبل التوسع، ثم ربط الإنفاق بالمبيعات الفعلية.</p></div><button class="primary" data-go="s9">خطة النمو ↗</button></div></section><section class="section" id="s1"><div class="section-head"><div class="section-no">01</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 01</div><h2>الملخص التنفيذي – Executive Summary</h2></div></div><div class="kpi-grid"><div class="kpi"><div class="eyebrow">Amount spent</div><div class="kpi-label">الإنفاق الإعلاني</div><div class="number"><span data-count="7244.98">7,244.98</span> <small>جنيه</small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Impressions</div><div class="kpi-label">مرات الظهور</div><div class="number"><span data-count="118225">118,225</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Reported reach</div><div class="kpi-label">الوصول الظاهر</div><div class="number"><span data-count="56424">56,424</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Conversations</div><div class="kpi-label">محادثات المبيعات</div><div class="number"><span data-count="285">285</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Engagements</div><div class="kpi-label">التفاعلات</div><div class="number"><span data-count="970">970</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Page visits</div><div class="kpi-label">زيارات الصفحة</div><div class="number"><span data-count="314">314</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Ad sets</div><div class="kpi-label">مجموعات الإعلانات</div><div class="number"><span data-count="7">7</span> <small></small></div><div class="kpi-line"></div></div><div class="kpi"><div class="eyebrow">Ads</div><div class="kpi-label">إجمالي الإعلانات</div><div class="number"><span data-count="18">18</span> <small></small></div><div class="kpi-line"></div></div></div><div class="prose"><article class="text-module"><p>خلال الفترة التي تغطيها البيانات المرسلة، تم تشغيل مجموعة من الحملات الإعلانية بأهداف مختلفة، شملت:</p>
+<ul>
+<li>حملات مبيعات واستقبال محادثات عبر Messenger.</li>
+<li>حملات تفاعل مع المنشورات.</li>
+<li>حملة لزيادة زيارات صفحة Facebook.</li>
+<li>مجموعة إعلانية بهدف مشاهدات الفيديو ThruPlay.</li>
+</ul>
+<p>النتائج الرئيسية:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المؤشر</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>إجمالي الإنفاق الإعلاني</td>
+<td>7,244.98 جنيه</td>
+</tr>
+<tr>
+<td>إجمالي مرات الظهور</td>
+<td>118,225</td>
+</tr>
+<tr>
+<td>إجمالي الوصول الظاهر</td>
+<td>56,424</td>
+</tr>
+<tr>
+<td>محادثات حملات المبيعات</td>
+<td>285</td>
+</tr>
+<tr>
+<td>تفاعلات مجموعات التفاعل</td>
+<td>970</td>
+</tr>
+<tr>
+<td>زيارات صفحة Facebook</td>
+<td>314</td>
+</tr>
+<tr>
+<td>عدد مجموعات الإعلانات</td>
+<td>7</td>
+</tr>
+<tr>
+<td>عدد الإعلانات في التقرير</td>
+<td>18 إعلانًا</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>القراءة العامة للأداء:</strong></p>
+<p>الحملات حققت حجمًا جيدًا من التفاعل والمحادثات، مع وجود اختلاف واضح في تكلفة المحادثة بين مجموعتي المبيعات. كما أظهرت بعض الإعلانات كفاءة أفضل من غيرها في تحقيق المحادثات والتفاعلات، وهو ما يوفر نقطة بداية واضحة لتحسين توزيع الميزانية واختيار الإعلانات التي تستحق التوسع.</p>
+<p>لكن يجب التأكيد أن المحادثة ليست بالضرورة طلبًا مؤكدًا أو عملية بيع مكتملة؛ لذلك نحتاج ربط نتائج الإعلانات بالطلبات الفعلية لتقييم الربحية بدقة.</p>
+</article></div></section><section class="section" id="s2"><div class="section-head"><div class="section-no">02</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 02</div><h2>الحساب المالي الكامل – Financial Breakdown</h2></div></div><div class="finance-grid"><div class="kpi"><span class="eyebrow">NET MEDIA SPEND</span><h3>صافي الإنفاق</h3><div class="number">7,244.98 <small>ج</small></div></div><div class="kpi"><span class="eyebrow">META TAX · 14%</span><h3>ضريبة Meta</h3><div class="number">1,014.30 <small>ج</small></div></div><div class="kpi"><span class="eyebrow">MANAGEMENT · 20%</span><h3>تشغيل وإدارة</h3><div class="number">1,449.00 <small>ج</small></div></div><div class="kpi total"><span class="eyebrow">TOTAL PAYABLE</span><h3>الإجمالي قبل تقريب البنود</h3><div class="number">9,708.27 <small>ج</small></div></div></div><div class="notice">مراجعة الحساب: مجموع البنود بعد تقريب كل بند إلى قرش = 9,708.28 ج، بينما تقريب الإجمالي غير المدوّر = 9,708.27 ج (المعتمد في التقرير). فرق التقريب قرش واحد.</div><div class="glass calculator"><div class="eyebrow">INTERACTIVE / FINANCE LAB</div><h3>محاكي الإنفاق والرسوم</h3><p>غيّر المدخلات لاستكشاف سيناريو افتراضي؛ لا يغيّر التقرير الأصلي.</p><div class="calc-fields"><label>الإنفاق (ج)<input id="calcSpend" min="0" step=".01" type="number" value="7244.98"/></label><label>الضريبة (%)<input id="calcTax" max="100" min="0" type="number" value="14"/></label><label>الإدارة (%)<input id="calcFee" max="100" min="0" type="number" value="20"/></label></div><div class="calc-out"><div><small>الضريبة</small><b id="taxOut">1,014.30</b></div><div><small>الإدارة</small><b id="feeOut">1,449.00</b></div><div><small>الإجمالي قبل تقريب البنود</small><b id="totalOut">9,708.27</b></div></div><button class="ghost" id="calcReset">استعادة القيم الأصلية</button></div><div class="prose"><article class="text-module"><h2><strong>إجمالي الإنفاق والرسوم</strong></h2>
+<p>صافي الإنفاق الإعلاني داخل Meta</p>
+<div class="metric-value"><strong>7,244.98 جنيه</strong></div>
+<p>المبلغ المسجل في إجمالي Amount Spent داخل مدير الإعلانات.</p>
+<p><strong>ضريبة Meta – 14%</strong></p>
+</article><article class="text-module"><h2><strong>1,014.30 ج</strong></h2>
+<p><strong>تشغيل وإدارة الحملات – 20%</strong></p>
+</article><article class="text-module"><h2><strong>1,449.00 ج</strong></h2>
+<p>الإجمالي النهائي المستحق</p>
+<div class="metric-value"><strong>9,708.27 جنيه</strong></div>
+</article><article class="text-module"><h3><strong>شرح الحساب</strong></h3>
+<p><strong>أولًا: صافي الإنفاق الإعلاني</strong></p>
+<p>7,244.98 جنيه، وهو إجمالي المبلغ الذي تم إنفاقه على الإعلانات حسب بيانات Meta.</p>
+<p><strong>ثانيًا: ضريبة Meta بنسبة 14%</strong></p>
+<p>7,244.98 × 14% = 1,014.2972</p>
+<p>بعد التقريب = <strong>1,014.30 جنيه</strong>.</p>
+<p><strong>ثالثًا: نسبة تشغيل الشركة بنسبة 20%</strong></p>
+<p>7,244.98 × 20% = 1,448.996</p>
+<p>بعد التقريب = <strong>1,449.00 جنيه</strong>.</p>
+<p><strong>رابعًا: الإجمالي النهائي</strong></p>
+<p>7,244.98 + 1,014.2972 + 1,448.996</p>
+<p>= 9,708.2732 ≈ <strong>9,708.27 جنيه</strong> بعد تقريب الإجمالي.</p>
+<blockquote>
+<p>تم حساب ضريبة Meta ونسبة تشغيل الشركة كلٌّ على أصل الإنفاق الإعلاني، وليس بإضافة نسبة التشغيل على المبلغ بعد الضريبة.</p>
+</blockquote>
+</article></div></section><section class="section" id="s3"><div class="section-head"><div class="section-no">03</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 03</div><h2>تحليل مجموعات الإعلانات – Ad Set Performance</h2></div></div><div class="chart-grid"><div class="chart"><h3>مقارنة عدد المحادثات</h3><div class="bar-row"><div class="bar-label"><bdi>New Sales lokalik</bdi><strong>131 </strong></div><div class="track"><i style="--w:85.065%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>New Sales egypt</bdi><strong>154 </strong></div><div class="track"><i style="--w:100.000%"></i></div></div></div><div class="chart"><h3>تكلفة المحادثة (جنيه)</h3><div class="bar-row"><div class="bar-label"><bdi>New Sales lokalik</bdi><strong>17.06 ج</strong></div><div class="track"><i style="--w:81.354%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>New Sales egypt</bdi><strong>20.97 ج</strong></div><div class="track"><i style="--w:100.000%"></i></div></div></div><div class="chart"><h3>تكلفة التفاعل (جنيه)</h3><div class="bar-row"><div class="bar-label"><bdi>Engagement Campaign 2</bdi><strong>1.43 ج</strong></div><div class="track"><i style="--w:59.091%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>Engagement Campaign</bdi><strong>1.07 ج</strong></div><div class="track"><i style="--w:44.215%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>Engagement post</bdi><strong>2.42 ج</strong></div><div class="track"><i style="--w:100.000%"></i></div></div></div></div><div class="prose"><article class="text-module"><div class="filterbar"><label>بحث داخل الجداول <input class="table-search" placeholder="اسم الإعلان أو المؤشر…" type="search"/></label><span class="muted">تصفية فورية</span></div><p>هذه أهم نقطة في التقرير؛ لأنها توضح أي هدف إعلاني حقق نتائج أفضل، وأين تم إنفاق الميزانية.</p>
+</article><article class="text-module"><h2><strong>جدول الأداء التفصيلي</strong></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>اسم مجموعة الإعلانات</th>
+<th>نوع النتيجة</th>
+<th>النتائج</th>
+<th>تكلفة النتيجة</th>
+<th>الإنفاق</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New Traffic Ad Set</td>
+<td>ThruPlay</td>
+<td>غير ظاهر</td>
+<td>—</td>
+<td>0.00 ج</td>
+</tr>
+<tr>
+<td>New Sales lokalik</td>
+<td>محادثات</td>
+<td>131</td>
+<td>17.06 ج</td>
+<td>2,234.51 ج</td>
+</tr>
+<tr>
+<td>New Sales egypt</td>
+<td>محادثات</td>
+<td>154</td>
+<td>20.97 ج</td>
+<td>3,229.31 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign 2</td>
+<td>تفاعلات</td>
+<td>335</td>
+<td>1.43 ج</td>
+<td>478.55 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign</td>
+<td>تفاعلات</td>
+<td>454</td>
+<td>1.07 ج</td>
+<td>486.02 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign like page</td>
+<td>زيارات صفحة</td>
+<td>314</td>
+<td>1.21 ج</td>
+<td>378.64 ج</td>
+</tr>
+<tr>
+<td>Engagement post</td>
+<td>تفاعلات</td>
+<td>181</td>
+<td>2.42 ج</td>
+<td>437.95 ج</td>
+</tr>
+<tr>
+<td><strong>الإجمالي</strong></td>
+<td>نتائج متعددة</td>
+<td>—</td>
+<td>—</td>
+<td><strong>7,244.98 ج</strong></td>
+</tr>
+</tbody>
+</table></div>
+</article><article class="text-module"><h2><strong>أولًا: حملات المبيعات – Sales Campaigns</strong></h2>
+</article><article class="text-module"><h3><strong>New Sales lokalik</strong></h3>
+<ul>
+<li>عدد المحادثات: <strong>131 محادثة</strong>.</li>
+<li>تكلفة المحادثة: <strong>17.06 جنيه</strong>.</li>
+<li>إجمالي الإنفاق: <strong>2,234.51 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>42,773</strong>.</li>
+<li>الوصول: <strong>13,473</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong></p>
+<p>هذه المجموعة حققت 131 محادثة بتكلفة أقل من مجموعة New Sales egypt.</p>
+<p>تكلفة المحادثة البالغة 17.06 جنيه تعتبر مؤشرًا جيدًا عند مقارنتها بالمجموعة الأخرى، لكن الحكم النهائي على كفاءتها يحتاج معرفة عدد المحادثات التي تحولت إلى طلبات فعلية.</p>
+<p><strong>التوصية:</strong></p>
+<ul>
+<li>مراجعة الإعلانات التي جلبت المحادثات.</li>
+<li>مراجعة جودة العملاء الذين بدأوا المحادثات.</li>
+<li>معرفة المنتجات التي استفسر عنها العملاء.</li>
+<li>اختبار Creatives جديدة بنفس الزوايا التي جذبت العملاء.</li>
+<li>زيادة الميزانية تدريجيًا إذا ثبتت جودة الطلبات وتكلفتها.</li>
+</ul>
+</article><article class="text-module"><h3><strong>New Sales egypt</strong></h3>
+<ul>
+<li>عدد المحادثات: <strong>154 محادثة</strong>.</li>
+<li>تكلفة المحادثة: <strong>20.97 جنيه</strong>.</li>
+<li>إجمالي الإنفاق: <strong>3,229.31 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>42,960</strong>.</li>
+<li>الوصول: <strong>21,054</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong></p>
+<p>حققت هذه المجموعة أعلى عدد محادثات بين مجموعتي المبيعات، حيث سجلت 154 محادثة.</p>
+<p>لكن تكلفة المحادثة أعلى من المجموعة الأولى بمقدار:</p>
+<p>20.97 − 17.06 = <strong>3.91 جنيه</strong>.</p>
+<p>أي أن تكلفة المحادثة أعلى بحوالي 22.9% مقارنةً بـNew Sales lokalik.</p>
+<p><strong>التوصية:</strong></p>
+<ul>
+<li>مراجعة جودة المحادثات وليس حجمها فقط.</li>
+<li>تحليل الجمهور الذي حقق أفضل نتائج.</li>
+<li>اختبار نسخ إعلانية جديدة.</li>
+<li>مراجعة الإعلانات ذات التكلفة الأعلى.</li>
+<li>عدم إيقاف المجموعة لمجرد ارتفاع تكلفة المحادثة قبل مراجعة جودة الطلبات.</li>
+</ul>
+</article><article class="text-module"><h3><strong>مقارنة حملات المبيعات</strong></h3>
+<p>عدد المحادثات</p>
+<p>مقارنة نتائج مجموعتي المبيعات الظاهرتين.</p>
+<p>تكلفة المحادثة</p>
+<p>الجنيه المصري لكل محادثة بدأت.</p>
+<p><strong>إجمالي حملات المبيعات:</strong></p>
+<ul>
+<li>مجموع المحادثات: 131 + 154 = <strong>285 محادثة</strong>.</li>
+<li>مجموع الإنفاق: 2,234.51 + 3,229.31 = <strong>5,463.82 جنيه</strong>.</li>
+<li>متوسط تكلفة المحادثة الموزون: 5,463.82 ÷ 285 = <strong>19.17 جنيه</strong>.</li>
+</ul>
+<p>هذا المتوسط هو المؤشر الأنسب عند تقييم تكلفة المحادثة للحملتين معًا، وليس المتوسط الحسابي البسيط لتكلفتيهما.</p>
+</article><article class="text-module"><h2><strong>ثانيًا: حملات التفاعل – Engagement Campaigns</strong></h2>
+</article><article class="text-module"><h3><strong>Engagement Campaign 2</strong></h3>
+<ul>
+<li>عدد التفاعلات: <strong>335</strong>.</li>
+<li>تكلفة التفاعل: <strong>1.43 جنيه</strong>.</li>
+<li>الإنفاق: <strong>478.55 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>10,232</strong>.</li>
+<li>الوصول: <strong>8,874</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong> حققت المجموعة 335 تفاعلًا، بتكلفة 1.43 جنيه للتفاعل الواحد. ويمكن الاستفادة منها في بناء جمهور مهتم بالمحتوى لإعادة استهدافه لاحقًا.</p>
+</article><article class="text-module"><h3><strong>Engagement Campaign</strong></h3>
+<ul>
+<li>عدد التفاعلات: <strong>454</strong>.</li>
+<li>تكلفة التفاعل: <strong>1.07 جنيه</strong>.</li>
+<li>الإنفاق: <strong>486.02 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>7,121</strong>.</li>
+<li>الوصول: <strong>6,341</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong> حققت أعلى عدد تفاعلات بين مجموعات التفاعل الثلاث، كما حققت أقل تكلفة تفاعل بينها.</p>
+<p>تعتبر هذه المجموعة نقطة جيدة لاختبار محتوى جديد مشابه من حيث الرسالة والأسلوب الإبداعي.</p>
+</article><article class="text-module"><h3><strong>Engagement post</strong></h3>
+<ul>
+<li>عدد التفاعلات: <strong>181</strong>.</li>
+<li>تكلفة التفاعل: <strong>2.42 جنيه</strong>.</li>
+<li>الإنفاق: <strong>437.95 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>6,981</strong>.</li>
+<li>الوصول: <strong>6,115</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong> سجلت المجموعة أعلى تكلفة تفاعل بين مجموعات التفاعل الثلاث.</p>
+<p>يجب مراجعة طبيعة المحتوى المستخدم، ومدى ارتباطه بالجمهور، وطريقة تقديم العرض أو الرسالة التسويقية.</p>
+</article><article class="text-module"><h3><strong>ملخص التفاعل</strong></h3>
+<ul>
+<li>إجمالي التفاعلات: 335 + 454 + 181 = <strong>970 تفاعلًا</strong>.</li>
+<li>إجمالي الإنفاق: <strong>1,402.52 جنيه</strong>.</li>
+<li>متوسط تكلفة التفاعل الموزون: 1,402.52 ÷ 970 = <strong>1.45 جنيه</strong>.</li>
+</ul>
+<p>تكلفة التفاعل حسب المجموعة</p>
+<p>كلما انخفضت التكلفة مع الحفاظ على جودة التفاعل كان الأداء أكثر كفاءة.</p>
+</article><article class="text-module"><h2><strong>ثالثًا: حملة زيارات الصفحة – Facebook Page Visits</strong></h2>
+<p><strong>Engagement Campaign like page</strong></p>
+<ul>
+<li>عدد زيارات الصفحة: <strong>314 زيارة</strong>.</li>
+<li>تكلفة الزيارة: <strong>1.21 جنيه</strong>.</li>
+<li>إجمالي الإنفاق: <strong>378.64 جنيه</strong>.</li>
+<li>مرات الظهور: <strong>8,158</strong>.</li>
+<li>الوصول: <strong>5,733</strong>.</li>
+</ul>
+<p><strong>التحليل:</strong></p>
+<p>الحملة حققت 314 زيارة لصفحة Facebook بتكلفة 1.21 جنيه للزيارة.</p>
+<p>هذا يعني أنها نجحت في جذب مستخدمين لزيارة الصفحة، لكن لا يمكن اعتبار الـ314 زيارة 314 متابعًا جديدًا؛ لأن الزيارة تختلف عن متابعة الصفحة.</p>
+<p><strong>التوصية:</strong></p>
+<ul>
+<li>قياس عدد المتابعين الجدد الناتجين عن الحملة.</li>
+<li>تحسين صورة الصفحة ومعلوماتها.</li>
+<li>تثبيت أفضل المنشورات والعروض.</li>
+<li>استخدام جمهور زوار الصفحة في حملات إعادة الاستهداف.</li>
+<li>قياس التحول من زيارة الصفحة إلى رسالة أو طلب.</li>
+</ul>
+</article></div></section><section class="section" id="s4"><div class="section-head"><div class="section-no">04</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 04</div><h2>تحليل الإعلانات نفسها – Ad Level Analysis</h2></div></div><div class="chart-grid"><div class="chart"><h3>محادثات إعلانات الرسائل الظاهرة</h3><div class="bar-row"><div class="bar-label"><bdi>form_3</bdi><strong>49 </strong></div><div class="track"><i style="--w:100.000%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>form_2</bdi><strong>39 </strong></div><div class="track"><i style="--w:79.592%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>form_1</bdi><strong>43 </strong></div><div class="track"><i style="--w:87.755%"></i></div></div></div><div class="chart"><h3>تكلفة المحادثة</h3><div class="bar-row"><div class="bar-label"><bdi>form_3</bdi><strong>15.74 ج</strong></div><div class="track"><i style="--w:82.973%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>form_2</bdi><strong>18.97 ج</strong></div><div class="track"><i style="--w:100.000%"></i></div></div><div class="bar-row"><div class="bar-label"><bdi>form_1</bdi><strong>16.82 ج</strong></div><div class="track"><i style="--w:88.666%"></i></div></div></div></div><div class="prose"><article class="text-module"><div class="filterbar"><label>بحث داخل الجداول <input class="table-search" placeholder="اسم الإعلان أو المؤشر…" type="search"/></label><span class="muted">تصفية فورية</span></div><p>الصورة الثانية تعرض 8 صفوف إعلانية من إجمالي 18 إعلانًا.</p>
+<p>مهم جدًا: هذه ليست كل الإعلانات، وبالتالي لا يصح اعتبار نتائج الصفوف الظاهرة هي إجمالي نتائج الـ18 إعلانًا.</p>
+</article><article class="text-module"><h2><strong>إعلانات الرسائل</strong></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الإعلان</th>
+<th>المحادثات</th>
+<th>تكلفة المحادثة</th>
+<th>الإنفاق</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>form_3</td>
+<td>49</td>
+<td>15.74 ج</td>
+<td>771.32 ج</td>
+</tr>
+<tr>
+<td>form_2</td>
+<td>39</td>
+<td>18.97 ج</td>
+<td>739.97 ج</td>
+</tr>
+<tr>
+<td>form_1</td>
+<td>43</td>
+<td>16.82 ج</td>
+<td>723.22 ج</td>
+</tr>
+<tr>
+<td><strong>الإجمالي الظاهر</strong></td>
+<td><strong>131</strong></td>
+<td>—</td>
+<td><strong>2,234.51 ج</strong></td>
+</tr>
+</tbody>
+</table></div>
+</article><article class="text-module"><h3><strong>form_3</strong></h3>
+<ul>
+<li>49 محادثة.</li>
+<li>15.74 جنيه تكلفة المحادثة.</li>
+<li>771.32 جنيه إجمالي الصرف.</li>
+</ul>
+<p>هذا الإعلان حقق أكبر عدد محادثات من بين إعلانات الرسائل الثلاثة الظاهرة، وسجل أقل تكلفة للمحادثة.</p>
+<p><strong>القرار المقترح:</strong> اعتباره أحد الإعلانات التي تستحق اختبار نسخ إبداعية جديدة منها، مع مراجعة جودة المحادثات والطلبات الناتجة عنه.</p>
+</article><article class="text-module"><h3><strong>form_2</strong></h3>
+<ul>
+<li>39 محادثة.</li>
+<li>18.97 جنيه تكلفة المحادثة.</li>
+<li>739.97 جنيه إجمالي الصرف.</li>
+</ul>
+<p>تكلفة المحادثة أعلى من form_3، كما أن عدد المحادثات أقل.</p>
+<p><strong>القرار المقترح:</strong> مراجعة التصميم والـHook والرسالة الإعلانية، وتجربة أكثر من نسخة قبل اتخاذ قرار الإيقاف.</p>
+</article><article class="text-module"><h3><strong>form_1</strong></h3>
+<ul>
+<li>43 محادثة.</li>
+<li>16.82 جنيه تكلفة المحادثة.</li>
+<li>723.22 جنيه إجمالي الصرف.</li>
+</ul>
+<p>حقق عدد محادثات قريبًا من form_3 مع تكلفة أعلى نسبيًا.</p>
+<p><strong>القرار المقترح:</strong> الاحتفاظ به للمقارنة واختبار تغييرات على النص أو الصورة أو العرض.</p>
+<p>أداء إعلانات الرسائل الظاهرة</p>
+<p>عدد المحادثات لكل إعلان.</p>
+</article><article class="text-module"><h2><strong>إعلانات التفاعل والزيارات الظاهرة</strong></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الإعلان</th>
+<th>النتيجة</th>
+<th>عدد النتائج</th>
+<th>التكلفة</th>
+<th>الإنفاق</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ad3 - Copy 2</td>
+<td>تفاعل</td>
+<td>22</td>
+<td>2.08 ج</td>
+<td>45.72 ج</td>
+</tr>
+<tr>
+<td>ad 3</td>
+<td>تفاعل</td>
+<td>3</td>
+<td>1.99 ج</td>
+<td>5.98 ج</td>
+</tr>
+<tr>
+<td>ad2 - Copy</td>
+<td>تفاعل</td>
+<td>94</td>
+<td>1.22 ج</td>
+<td>114.37 ج</td>
+</tr>
+<tr>
+<td>like page facebook</td>
+<td>زيارات صفحة</td>
+<td>314</td>
+<td>1.21 ج</td>
+<td>378.64 ج</td>
+</tr>
+<tr>
+<td>ad 2</td>
+<td>تفاعل</td>
+<td>449</td>
+<td>1.06 ج</td>
+<td>477.10 ج</td>
+</tr>
+</tbody>
+</table></div>
+</article><article class="text-module"><h3><strong>قراءة الإعلانات</strong></h3>
+<p><strong>ad 2:</strong></p>
+<p>حقق 449 تفاعلًا بتكلفة 1.06 جنيه، وهي أقل تكلفة تفاعل بين الصفوف الظاهرة، وأعلى عدد تفاعلات بينها.</p>
+<p><strong>ad2 - Copy:</strong></p>
+<p>حقق 94 تفاعلًا بتكلفة 1.22 جنيه، ويستحق المقارنة مع الإعلان الأصلي لمعرفة أثر التعديلات على الأداء.</p>
+<p><strong>ad3 - Copy 2:</strong></p>
+<p>حقق 22 تفاعلًا بتكلفة 2.08 جنيه، وتحتاج نسخته الإبداعية إلى مراجعة مقارنة بالإعلانات الأقل تكلفة.</p>
+<p><strong>ad 3:</strong></p>
+<p>حقق 3 تفاعلات فقط بتكلفة 1.99 جنيه. حجم البيانات محدود جدًا، فلا يصح اتخاذ قرار كبير اعتمادًا على هذه النتيجة وحدها.</p>
+<p><strong>like page facebook:</strong></p>
+<p>حقق 314 زيارة للصفحة بتكلفة 1.21 جنيه، ويجب فصل هذه النتيجة عن التفاعلات وعن المتابعين الجدد.</p>
+<blockquote>
+<p>إجمالي نتائج الإعلانات الظاهرة ليس إجمالي نتائج الـ18 إعلانًا؛ التقرير يوضح فقط البيانات التي يمكن قراءتها من الصورة.</p>
+</blockquote>
+</article></div></section><section class="section" id="s5"><div class="section-head"><div class="section-no">05</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 05</div><h2>شرح جميع مؤشرات الأداء – Marketing Metrics Explained</h2></div></div><div class="prose"><article class="text-module"><p>ده قسم مهم جدًا؛ لأنه بيشرح للعميل كل رقم معناه وإزاي بنستخدمه في اتخاذ القرار.</p>
+</article><article class="text-module"><h2><strong>1. Amount Spent – إجمالي الإنفاق</strong></h2>
+<div class="metric-value"><strong>7,244.98 جنيه</strong></div>
+<p>هو إجمالي المبلغ الذي تم إنفاقه فعليًا على الإعلانات.</p>
+<p><strong>أهميته:</strong> معرفة حجم الاستثمار الإعلاني، وحساب تكلفة النتائج والرسوم والعائد.</p>
+</article><article class="text-module"><h2><strong>2. Impressions – مرات الظهور</strong></h2>
+<div class="metric-value"><strong>118,225</strong></div>
+<p>عدد مرات ظهور الإعلانات على شاشات المستخدمين.</p>
+<p>لو نفس الشخص شاف الإعلان 5 مرات، يتم تسجيل 5 مرات ظهور.</p>
+<p><strong>أهميته:</strong> قياس حجم توزيع الإعلانات وانتشارها.</p>
+</article><article class="text-module"><h2><strong>3. Reach – الوصول</strong></h2>
+<div class="metric-value"><strong>56,424</strong></div>
+<p>عدد الأشخاص أو الحسابات التي وصلت إليها الإعلانات حسب إجمالي عمود Reach الظاهر.</p>
+<p><strong>أهميته:</strong> معرفة حجم الجمهور الذي تعرض للإعلانات.</p>
+<p>تنبيه: الوصول المجمع بين مجموعات الإعلانات قد يتضمن تداخلًا بين الجماهير، لذلك لا يعني بالضرورة عدد أشخاص فريدين على مستوى الحساب بالكامل.</p>
+</article><article class="text-module"><h2><strong>4. Frequency – معدل التكرار</strong></h2>
+<div class="metric-value"><strong>2.10×</strong></div>
+<p>المعادلة:</p>
+<p>118,225 ÷ 56,424 = 2.10</p>
+<p>هذه نسبة حسابية تقريبية وفق الإجماليين الظاهرين. مجموع الوصول على مستوى المجموعات المدرجة هو 61,590؛ لا يمكن التحقق من إزالة التكرار أو من سبب الفرق مع 56,424 دون اللقطات الأصلية.</p>
+<p><strong>أهميته:</strong> معرفة عدد مرات تعرض الجمهور للإعلان.</p>
+<p>إذا ارتفع التكرار وبدأت النتائج في التراجع، فقد نحتاج إلى تجديد المحتوى الإعلاني أو توسيع الجمهور.</p>
+</article><article class="text-module"><h2><strong>5. Results – النتائج</strong></h2>
+<p>النتيجة تختلف باختلاف هدف الحملة:</p>
+<ul>
+<li>Sales: محادثات بدأت.</li>
+<li>Engagement: تفاعلات.</li>
+<li>Page Visits: زيارات صفحة.</li>
+<li>ThruPlay: مشاهدات فيديو مؤهلة وفق تعريف Meta.</li>
+</ul>
+<p><strong>أهميته:</strong> تقييم كل حملة حسب الهدف الذي أنشئت من أجله، وليس جمع كل أنواع النتائج في رقم واحد.</p>
+</article><article class="text-module"><h2><strong>6. Cost per Result – تكلفة النتيجة</strong></h2>
+<p>في حملات المبيعات، متوسط التكلفة الموزون:</p>
+<div class="metric-value"><strong>19.17 جنيه</strong></div>
+<p>المعادلة:</p>
+<p>5,463.82 ÷ 285 = 19.17 جنيه.</p>
+<p><strong>أهميته:</strong> معرفة تكلفة الحصول على محادثة واحدة، ومقارنة كفاءة المجموعات الإعلانية.</p>
+<p>لكن لا يجب اعتبارها تكلفة بيع؛ لأن المحادثة قد لا تتحول إلى طلب.</p>
+</article><article class="text-module"><h2><strong>7. CPM – Cost Per 1,000 Impressions</strong></h2>
+<div class="metric-value"><strong>61.28 جنيه</strong></div>
+<p>المعادلة:</p>
+<p>7,244.98 ÷ 118,225 × 1,000 = 61.28 جنيه.</p>
+<p>هو متوسط تكلفة عرض الإعلان ألف مرة.</p>
+<p><strong>أهميته:</strong> فهم تكلفة الوصول إلى الجمهور من خلال مرات الظهور، ومتابعة تغير المنافسة وتكلفة المزاد.</p>
+</article><article class="text-module"><h2><strong>8. CTR – Click Through Rate</strong></h2>
+<p><strong>غير متاح في الصور المرسلة.</strong></p>
+<p>يقيس نسبة النقرات إلى مرات الظهور.</p>
+<p>المعادلة:</p>
+<p>CTR = عدد النقرات ÷ مرات الظهور × 100</p>
+<p><strong>أهميته:</strong> قياس قدرة الإعلان على جذب انتباه المستخدم ودفعه للنقر.</p>
+<p>نحتاج عمود CTR (Link Click-Through Rate) وCTR (All).</p>
+</article><article class="text-module"><h2><strong>9. CPC – Cost Per Click</strong></h2>
+<p><strong>غير متاح في الصور المرسلة.</strong></p>
+<p>المعادلة:</p>
+<p>CPC = إجمالي الإنفاق ÷ عدد النقرات.</p>
+<p><strong>أهميته:</strong> معرفة تكلفة كل نقرة، ومقارنة كفاءة الإعلانات في جذب الزيارات.</p>
+</article><article class="text-module"><h2><strong>10. Engagement – التفاعل</strong></h2>
+<div class="metric-value"><strong>970 تفاعلًا</strong></div>
+<p>هو مجموع التفاعلات الظاهرة في مجموعات التفاعل الثلاث.</p>
+<p><strong>أهميته:</strong> قياس استجابة الجمهور للمحتوى، لكنه لا يثبت أن الجمهور اشترى أو حتى بدأ محادثة.</p>
+</article><article class="text-module"><h2><strong>11. Page Visits – زيارات الصفحة</strong></h2>
+<div class="metric-value"><strong>314 زيارة</strong></div>
+<p>عدد زيارات صفحة Facebook الناتجة عن مجموعة الزيارات.</p>
+<p><strong>أهميته:</strong> معرفة قدرة الإعلان على جذب المستخدمين إلى الصفحة.</p>
+</article><article class="text-module"><h2><strong>12. Purchases – عمليات الشراء</strong></h2>
+<p><strong>غير متاحة في البيانات المرسلة.</strong></p>
+<p>هي عدد عمليات الشراء التي تم تسجيلها وإسنادها للحملات.</p>
+<p>نحتاج تسجيل الطلبات الفعلية أو إعداد تتبع المشتريات.</p>
+</article><article class="text-module"><h2><strong>13. CPA – Cost Per Acquisition</strong></h2>
+<p><strong>غير متاح حاليًا.</strong></p>
+<p>هو متوسط تكلفة الحصول على عملية شراء أو عميل جديد وفق تعريف التحويل الذي نعتمده.</p>
+<p>المعادلة:</p>
+<p>CPA = إجمالي الإنفاق ÷ عدد المشتريات المؤكدة.</p>
+</article><article class="text-module"><h2><strong>14. ROAS – Return on Ad Spend</strong></h2>
+<p><strong>غير متاح حاليًا.</strong></p>
+<p>يقيس العائد المالي الناتج عن الإنفاق الإعلاني.</p>
+<p>المعادلة:</p>
+<p>ROAS = قيمة المبيعات المنسوبة للإعلانات ÷ الإنفاق الإعلاني.</p>
+<p>مثال توضيحي فقط: لو تم إنفاق 1,000 جنيه وحققت الإعلانات مبيعات موثقة بقيمة 4,000 جنيه، يصبح ROAS = 4×.</p>
+<p>لا يمكن حساب ROAS الفعلي من الصور الحالية دون بيانات الإيرادات.</p>
+</article><article class="text-module"><h2><strong>15. Result Rate – معدل النتائج</strong></h2>
+<p>يقيس نسبة الأشخاص الذين قاموا بالإجراء المستهدف من إجمالي الجمهور أو مرات الظهور، حسب تعريف المؤشر المستخدم.</p>
+<p><strong>أهميته:</strong> تقييم قدرة الإعلان على تحويل المشاهدة أو الوصول إلى الإجراء المطلوب.</p>
+</article><article class="text-module"><h2><strong>16. Quality Ranking – ترتيب الجودة</strong></h2>
+<p>مؤشر تشخيصي من Meta يقارن الجودة المتصورة للإعلان بإعلانات أخرى تنافس على الجمهور نفسه.</p>
+</article><article class="text-module"><h2><strong>17. Engagement Rate Ranking – ترتيب معدل التفاعل</strong></h2>
+<p>يوضح مستوى التفاعل المتوقع للإعلان مقارنة بإعلانات منافسة على نفس الجمهور.</p>
+</article><article class="text-module"><h2><strong>18. Conversion Rate Ranking – ترتيب معدل التحويل</strong></h2>
+<p>يقارن معدل التحويل المتوقع للإعلان بمعدلات الإعلانات المنافسة.</p>
+<p><strong>ملاحظة:</strong> هذه الترتيبات غير ظاهرة في الصور، ولذلك لا يمكن إصدار تقييم لها في هذا التقرير.</p>
+</article><article class="text-module"><h2><strong>19. Attribution Setting – إعداد الإسناد</strong></h2>
+<p>ظهر في اللقطات إعداد:</p>
+<p><strong>7-day click or 1-day view</strong></p>
+<p>يعني أن Meta تستخدم نافذة إسناد تصل إلى 7 أيام بعد النقر أو يوم واحد بعد مشاهدة الإعلان وفق إعداد الإسناد.</p>
+<p><strong>أهميته:</strong> فهم طريقة احتساب النتائج المنسوبة للإعلانات، وعدم الخلط بينها وبين كل المبيعات التي حدثت خلال الفترة.</p>
+</article></div></section><section class="section" id="s6"><div class="section-head"><div class="section-no">06</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 06</div><h2>قراءة توزيع الإنفاق</h2></div></div><div class="distribution"><div class="donut"><div><small>إجمالي الصرف</small><strong>7,244.98</strong><small>EGP</small></div></div><div class="legend"><div><i style="background:#5e8b7e"></i> المبيعات <strong>75.41%</strong></div><div><i style="background:#a7c7e7"></i> التفاعل <strong>19.36%</strong></div><div><i style="background:#f8aeb7"></i> زيارات الصفحة <strong>5.23%</strong></div><div><i style="background:#d9e4e6"></i> ThruPlay <strong>0%</strong></div></div></div><div class="prose"><article class="text-module"><p>إجمالي الإنفاق 7,244.98 جنيه موزع كالتالي:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>النشاط</th>
+<th>الإنفاق</th>
+<th>نسبة الإنفاق</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>حملات المبيعات</td>
+<td>5,463.82 ج</td>
+<td>75.41%</td>
+</tr>
+<tr>
+<td>حملات التفاعل</td>
+<td>1,402.52 ج</td>
+<td>19.36%</td>
+</tr>
+<tr>
+<td>زيارات الصفحة</td>
+<td>378.64 ج</td>
+<td>5.23%</td>
+</tr>
+<tr>
+<td>الزيارات/ThruPlay</td>
+<td>0.00 ج</td>
+<td>0%</td>
+</tr>
+<tr>
+<td><strong>الإجمالي</strong></td>
+<td><strong>7,244.98 ج</strong></td>
+<td><strong>100%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>توزيع الإنفاق الإعلاني</p>
+<p>توزيع الصرف حسب نوع مجموعات الإعلانات الظاهرة.</p>
+<p>التفاعل</p>
+<p>المبيعات</p>
+<p>زيارات الصفحة</p>
+<p><strong>التحليل:</strong></p>
+<p>أكبر جزء من الميزانية تم توجيهه إلى حملات المبيعات، وهو ما يتناسب مع الرغبة في زيادة الطلبات والمحادثات.</p>
+<p>كما تم تخصيص جزء من الميزانية لبناء التفاعل وزيارات الصفحة، وهي أنشطة يمكن استخدامها لدعم حملات المبيعات وإعادة الاستهداف.</p>
+</article></div></section><section class="section" id="s7"><div class="section-head"><div class="section-no">07</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 07</div><h2>تحليل الميزانيات اليومية – Daily Budgets</h2></div></div><div class="prose"><article class="text-module"><div class="filterbar"><label>بحث داخل الجداول <input class="table-search" placeholder="اسم الإعلان أو المؤشر…" type="search"/></label><span class="muted">تصفية فورية</span></div><p>الميزانيات اليومية الظاهرة في الصورة:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>مجموعة الإعلانات</th>
+<th>الميزانية اليومية</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New Traffic Ad Set</td>
+<td>200 ج</td>
+</tr>
+<tr>
+<td>New Sales lokalik</td>
+<td>200 ج</td>
+</tr>
+<tr>
+<td>New Sales egypt</td>
+<td>300 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign 2</td>
+<td>200 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign</td>
+<td>200 ج</td>
+</tr>
+<tr>
+<td>Engagement Campaign like page</td>
+<td>180 ج</td>
+</tr>
+<tr>
+<td>Engagement post</td>
+<td>200 ج</td>
+</tr>
+<tr>
+<td><strong>الإجمالي النظري</strong></td>
+<td><strong>1,480 ج يوميًا</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>مهم:</strong> مجموع الميزانيات اليومية لا يعني أن هذا المبلغ تم إنفاقه يوميًا بالفعل؛ فهو مجرد مجموع الميزانيات المحددة للمجموعات الظاهرة. كما أن اللقطة توضح اختلاف حالات التشغيل، لذلك لا نعتبر 1,480 جنيه إنفاقًا يوميًا فعليًا.</p>
+</article></div></section><section class="section" id="s8"><div class="section-head"><div class="section-no">08</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 08</div><h2>أهم الاستنتاجات التسويقية – Key Findings</h2></div></div><div class="prose"><article class="text-module"><h3><strong>الاستنتاج الأول: مجموعة lokalik أكثر كفاءة في تكلفة المحادثة</strong></h3>
+<p>حققت تكلفة 17.06 جنيه للمحادثة، مقارنة بـ20.97 جنيه في مجموعة egypt.</p>
+<p>هذا يجعلها نقطة تستحق الدراسة والتوسع إذا كانت جودة العملاء والطلبات الناتجة عنها جيدة.</p>
+</article><article class="text-module"><h3><strong>الاستنتاج الثاني: حملة egypt حققت حجم محادثات أعلى</strong></h3>
+<p>154 محادثة مقابل 131، لكنها احتاجت إلى إنفاق أعلى وتكلفة أكبر للمحادثة.</p>
+</article><article class="text-module"><h3><strong>الاستنتاج الثالث: إعلان form_3 يستحق اختبار التوسع</strong></h3>
+<p>حقق 49 محادثة بتكلفة 15.74 جنيه، وهو أفضل إعلان رسائل ظاهر من حيث تكلفة المحادثة وعدد المحادثات.</p>
+</article><article class="text-module"><h3><strong>الاستنتاج الرابع: Engagement Campaign حققت أفضل تكلفة تفاعل</strong></h3>
+<p>سجلت 454 تفاعلًا بتكلفة 1.07 جنيه، ويمكن الاستفادة من المحتوى المستخدم في تطوير نسخ جديدة.</p>
+</article><article class="text-module"><h3><strong>الاستنتاج الخامس: هناك ضرورة لربط الحملات بالمبيعات الفعلية</strong></h3>
+<p>لا يكفي قياس نجاح الحملات بعدد المحادثات. نحتاج أن نعرف:</p>
+<ul>
+<li>كم عميل سأل عن منتج؟</li>
+<li>كم عميل طلب بالفعل؟</li>
+<li>كم طلب تم تأكيده؟</li>
+<li>كم طلب تم تسليمه؟</li>
+<li>كم طلب تم إلغاؤه؟</li>
+<li>ما إجمالي الإيرادات الناتجة من الإعلانات؟</li>
+</ul>
+<p>هذه البيانات هي التي تحدد تكلفة البيع الحقيقية وربحية الحملات.</p>
+</article></div></section><section class="section" id="s9"><div class="section-head"><div class="section-no">09</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 09</div><h2>خطة تحسين الأداء – Optimization &amp; Scaling Plan</h2></div></div><div class="glass workflow"><div class="eyebrow">MESSENGER / CONVERSION JOURNEY</div><h3>رحلة العميل</h3><div class="journey" id="journey"></div><div class="chart-note" id="journeyInfo"></div></div><div class="prose"><article class="text-module"><h2><strong>المرحلة الأولى: مراجعة النتائج الحالية</strong></h2>
+<p>الهدف هو تحديد الإعلانات التي تجلب محادثات ذات جودة، وليس فقط الإعلانات الأقل تكلفة.</p>
+<p>الإجراءات:</p>
+<ol>
+<li>مراجعة جميع المحادثات الناتجة عن حملات المبيعات.</li>
+<li>تصنيف المحادثات حسب جودة العميل واهتمامه.</li>
+<li>تحديد عدد الطلبات المؤكدة الناتجة عن كل إعلان.</li>
+<li>مقارنة تكلفة المحادثة بتكلفة الطلب الفعلي.</li>
+<li>تحديد الإعلانات التي تستحق زيادة الميزانية.</li>
+</ol>
+</article><article class="text-module"><h2><strong>المرحلة الثانية: تطوير الـCreatives</strong></h2>
+<p>نقترح تجهيز مجموعة إعلانات جديدة بأكثر من زاوية:</p>
+<p><strong>1. Product Focus</strong></p>
+<p>إظهار المنتج بوضوح مع التركيز على جودته وتفاصيله.</p>
+<p><strong>2. Offer-Based Creative</strong></p>
+<p>إبراز العرض والسعر والقيمة التي يحصل عليها العميل.</p>
+<p><strong>3. Problem / Solution</strong></p>
+<p>عرض مشكلة العميل وكيف يقدم المنتج حلًا لها.</p>
+<p><strong>4. Social Proof</strong></p>
+<p>استخدام تقييمات العملاء وتجاربهم الحقيقية.</p>
+<p><strong>5. Video / Reels</strong></p>
+<p>فيديوهات قصيرة تعرض المنتجات والتفاصيل والعروض بطريقة جذابة.</p>
+<p><strong>6. Retargeting Creatives</strong></p>
+<p>محتوى مخصص للأشخاص الذين تفاعلوا أو أرسلوا رسائل أو زاروا الصفحة ولم يكملوا الطلب.</p>
+</article><article class="text-module"><h2><strong>المرحلة الثالثة: تحسين إدارة Messenger</strong></h2>
+<p>يجب التعامل مع كل محادثة باعتبارها Lead داخل نظام متابعة واضح.</p>
+<p><strong>مسار العميل المقترح</strong></p>
+<ol>
+<li><p><strong>New Message</strong></p>
+<p>وصول رسالة جديدة من الإعلان.</p>
+</li>
+<li><p><strong>Qualified Lead</strong></p>
+<p>العميل مهتم فعلًا بالمنتج أو الخدمة.</p>
+</li>
+<li><p><strong>Offer Sent</strong></p>
+<p>إرسال السعر والتفاصيل والعرض المناسب.</p>
+</li>
+<li><p><strong>Follow-up</strong></p>
+<p>متابعة العميل إذا لم يكمل الطلب.</p>
+</li>
+<li><p><strong>Confirmed Order</strong></p>
+<p>تأكيد الطلب وتسجيل قيمته.</p>
+</li>
+<li><p><strong>Delivered Order</strong></p>
+<p>تسليم الطلب وتسجيل الإيراد الفعلي.</p>
+</li>
+</ol>
+</article><article class="text-module"><h3><strong>نظام المتابعة المقترح</strong></h3>
+<ul>
+<li>متابعة العميل الذي لم يرد بعد إرسال التفاصيل.</li>
+<li>متابعة من طلب معرفة السعر ولم يؤكد الطلب.</li>
+<li>متابعة العملاء الذين أبدوا اهتمامًا ثم توقفوا عن الرد.</li>
+<li>تسجيل سبب عدم الشراء.</li>
+<li>تسجيل مصدر العميل واسم الإعلان الذي جاء منه.</li>
+<li>عدم إزعاج العميل برسائل متكررة، مع احترام رغبته في عدم المتابعة.</li>
+</ul>
+</article><article class="text-module"><h2><strong>المرحلة الرابعة: Scaling</strong></h2>
+<p>لا نزيد الميزانية لمجرد أن تكلفة المحادثة منخفضة.</p>
+<p>نبدأ بزيادة الإنفاق عندما تتوفر ثلاثة شروط:</p>
+<ol>
+<li>تكلفة الطلب الفعلي مقبولة بالنسبة لهامش الربح.</li>
+<li>جودة العملاء مستقرة.</li>
+<li>يوجد عدد كافٍ من الطلبات المؤكدة لتقييم الأداء.</li>
+</ol>
+<p><strong>آلية التوسع المقترحة:</strong></p>
+<ul>
+<li>الاحتفاظ بالإعلانات التي أثبتت جودة نتائجها.</li>
+<li>زيادة الميزانية تدريجيًا بدلًا من مضاعفتها فجأة.</li>
+<li>اختبار جماهير جديدة في مجموعات منفصلة.</li>
+<li>إنتاج Creatives جديدة باستمرار.</li>
+<li>مراجعة تكلفة الطلب يوميًا أو حسب حجم البيانات.</li>
+<li>إعادة توزيع الميزانية بناءً على الربحية وليس عدد الرسائل وحده.</li>
+</ul>
+</article></div></section><section class="section" id="s10"><div class="section-head"><div class="section-no">10</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 10</div><h2>خطة قياس المبيعات الفعلية – Sales Tracking</h2></div></div><div class="tool-panel"><div class="tool-head"><div><span class="eyebrow">LIVE WORKSHEET · LOCAL</span><h3>سجل متابعة الطلبات</h3><p>أدخل البيانات الفعلية فقط. يُحفظ السجل محليًا على هذا المتصفح.</p></div><div class="actions"><button id="addRow">+ إضافة صف</button><button class="ghost" id="csv">تصدير CSV</button></div></div><div class="table-wrap"><table id="tracker"><thead><tr><th>التاريخ</th><th>الإعلان</th><th>المحادثات</th><th>المؤهلون</th><th>المؤكدة</th><th>المسلّمة</th><th>الإيرادات ج</th><th>الإنفاق ج</th><th>حذف</th></tr></thead><tbody></tbody></table></div><div class="tracker-summary" id="trackerSummary"></div><p class="muted">تُحسب المؤشرات من المدخلات المكتملة فقط؛ لا تُعامل الخانات الفارغة كصفر.</p></div><div class="prose"><article class="text-module"><p>نقترح إنشاء جدول متابعة يومي بالشكل التالي:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>التاريخ</th>
+<th>الإعلان</th>
+<th>المحادثات</th>
+<th>العملاء المؤهلون</th>
+<th>الطلبات المؤكدة</th>
+<th>الطلبات المسلّمة</th>
+<th>الإيرادات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>يوم 1</td>
+<td>form_3</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>يوم 1</td>
+<td>form_2</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>يوم 1</td>
+<td>form_1</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>هذه البيانات ستساعدنا على حساب:</p>
+<ul>
+<li>Qualified Lead Rate.</li>
+<li>Conversation-to-Order Rate.</li>
+<li>Cost Per Confirmed Order.</li>
+<li>Cost Per Delivered Order.</li>
+<li>Average Order Value.</li>
+<li>Revenue.</li>
+<li>ROAS.</li>
+<li>Return on Marketing Investment.</li>
+</ul>
+</article></div></section><section class="section" id="s11"><div class="section-head"><div class="section-no">11</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 11</div><h2>مؤشرات الأداء التي يجب متابعتها في الفترة القادمة</h2></div></div><div class="prose"><article class="text-module"><div class="filterbar"><label>بحث داخل الجداول <input class="table-search" placeholder="اسم الإعلان أو المؤشر…" type="search"/></label><span class="muted">تصفية فورية</span></div><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المؤشر</th>
+<th>ما الذي نريد قياسه؟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amount Spent</td>
+<td>إجمالي الإنفاق</td>
+</tr>
+<tr>
+<td>Impressions</td>
+<td>مرات الظهور</td>
+</tr>
+<tr>
+<td>Reach</td>
+<td>الوصول</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>التكرار</td>
+</tr>
+<tr>
+<td>CPM</td>
+<td>تكلفة ألف ظهور</td>
+</tr>
+<tr>
+<td>CTR Link</td>
+<td>نسبة النقر على الرابط</td>
+</tr>
+<tr>
+<td>CTR All</td>
+<td>نسبة جميع النقرات</td>
+</tr>
+<tr>
+<td>CPC</td>
+<td>تكلفة النقرة</td>
+</tr>
+<tr>
+<td>Messaging Conversations</td>
+<td>عدد المحادثات</td>
+</tr>
+<tr>
+<td>Cost Per Conversation</td>
+<td>تكلفة المحادثة</td>
+</tr>
+<tr>
+<td>Qualified Leads</td>
+<td>العملاء المؤهلون</td>
+</tr>
+<tr>
+<td>Confirmed Orders</td>
+<td>الطلبات المؤكدة</td>
+</tr>
+<tr>
+<td>Delivered Orders</td>
+<td>الطلبات المسلّمة</td>
+</tr>
+<tr>
+<td>CPA</td>
+<td>تكلفة الحصول على طلب</td>
+</tr>
+<tr>
+<td>AOV</td>
+<td>متوسط قيمة الطلب</td>
+</tr>
+<tr>
+<td>Revenue</td>
+<td>الإيرادات</td>
+</tr>
+<tr>
+<td>ROAS</td>
+<td>العائد على الإنفاق الإعلاني</td>
+</tr>
+</tbody>
+</table></div>
+</article></div></section><section class="section" id="s12"><div class="section-head"><div class="section-no">12</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 12</div><h2>الأدلة المصوّرة – Meta Ads Manager Screenshots</h2></div></div><div class="evidence-grid"><label class="upload"><span class="upload-icon">▧</span><b>Meta Ads Manager — Ad Sets</b><span>اضغط لإضافة لقطة الشاشة الأصلية</span><input accept="image/*" data-evidence="0" type="file"/><img alt="Meta Ads Manager — Ad Sets" hidden=""/></label><label class="upload"><span class="upload-icon">▧</span><b>Meta Ads Manager — Ads</b><span>اضغط لإضافة لقطة الشاشة الأصلية</span><input accept="image/*" data-evidence="1" type="file"/><img alt="Meta Ads Manager — Ads" hidden=""/></label></div><div class="notice">لم تُرفق لقطات Meta الأصلية مع النص الحالي؛ هذه خانات لإضافتها دون تعديل. الصورة المرفقة هي مرجع التصميم فقط.</div><div class="prose"><article class="text-module"><p>يمكن إضافة الصورتين الأصليتين في الخانتين أعلاه، دون تعديل.</p>
+<p><strong>الصورة الأولى: مستوى Ad Sets</strong></p>
+<p>توضح:</p>
+<ul>
+<li>مجموعات الإعلانات السبع.</li>
+<li>أهداف كل مجموعة.</li>
+<li>عدد النتائج.</li>
+<li>تكلفة النتيجة.</li>
+<li>الميزانية اليومية.</li>
+<li>الإنفاق الفعلي.</li>
+<li>مرات الظهور.</li>
+<li>الوصول.</li>
+<li>حالة المجموعات الظاهرة.</li>
+</ul>
+<p><strong>الصورة الثانية: مستوى Ads</strong></p>
+<p>توضح:</p>
+<ul>
+<li>أسماء الإعلانات.</li>
+<li>الإعلانات الثلاثة الخاصة بالرسائل.</li>
+<li>تكلفة كل محادثة.</li>
+<li>الإعلانات الخاصة بالتفاعل.</li>
+<li>إعلان زيارات الصفحة.</li>
+<li>الإنفاق لكل إعلان ظاهر.</li>
+<li>أن الجدول يعرض 8 صفوف من أصل 18 إعلانًا.</li>
+</ul>
+</article></div></section><section class="section" id="s13"><div class="section-head"><div class="section-no">13</div><div><div class="eyebrow">JINNY ADV / REPORT SECTION 13</div><h2>الخلاصة النهائية – Final Conclusion</h2></div></div><div class="prose"><article class="text-module"><p>نجحت الحملات الإعلانية في تحقيق نتائج متعددة على مستوى المحادثات والتفاعل وزيارات الصفحة، بإجمالي إنفاق إعلاني بلغ 7,244.98 جنيه.</p>
+<p>كما أظهرت البيانات وجود اختلافات واضحة في كفاءة مجموعات الإعلانات، وهو ما يمنحنا فرصة لتحسين الأداء من خلال مراجعة الإعلانات الأكثر كفاءة، وتطوير المحتوى الإعلاني، وتحسين استهداف الجمهور، وتفعيل نظام متابعة منظم للعملاء.</p>
+<p>لكن المرحلة القادمة يجب أن تنتقل من قياس عدد المحادثات والتفاعلات إلى قياس المبيعات الفعلية والطلبات المسلّمة والإيرادات.</p>
+<p><strong>هدفنا ليس فقط الحصول على نتائج إعلانية أكثر، بل تحويل الإنفاق الإعلاني إلى مبيعات قابلة للقياس، مع تحسين تكلفة الحصول على العميل وزيادة العائد من كل جنيه يتم استثماره.</strong></p>
+</article><article class="text-module"><h2><strong>ملاحظات مهمة قبل تسليم التقرير</strong></h2>
+<ol>
+<li>إجمالي الصرف 7,244.98 جنيه مؤكد من الصورة.</li>
+<li>إجمالي 285 محادثة خاص بمجموعتي المبيعات الظاهرتين.</li>
+<li>إجمالي 970 تفاعلًا خاص بمجموعات التفاعل الثلاث.</li>
+<li>عدد 314 خاص بزيارات الصفحة وليس المتابعين الجدد.</li>
+<li>أرقام CTR وCPC وPurchases وROAS غير ظاهرة، فلا نضع لها قيمًا تقديرية.</li>
+<li>لا نخلط نتائج الإعلانات الـ8 الظاهرة بإجمالي نتائج الـ18 إعلانًا.</li>
+<li>الأرقام المالية بعد الضريبة والتشغيل مبنية على احتساب النسبتين على أصل الإنفاق.</li>
+</ol>
+</article></div></section><footer class="footer">JINNY ADV © · تقرير مبني على النص المرفق، وليس اتصالًا مباشرًا بمدير الإعلانات.</footer></main></div><script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const fmt=(n,d=0)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+function get(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
+function save(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
+function theme(on){document.body.classList.toggle('light',on);$('#theme').textContent=on?'☾ داكن':'☀ فاتح';save('jinny-theme',on)}theme(get('jinny-theme',false));$('#theme').onclick=()=>theme(!document.body.classList.contains('light'));
+$('#print').onclick=()=>window.print();$('#menu').onclick=()=>$('.sidebar').classList.toggle('open');$$('.sidebar a').forEach(a=>a.onclick=()=>$('.sidebar').classList.remove('open'));
+function progress(){const max=document.documentElement.scrollHeight-innerHeight;$('.reading-progress').style.width=(max>0?scrollY/max*100:0)+'%'}window.addEventListener('scroll',progress,{passive:true});progress();
+const sectionObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');$$('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===e.target.id))}}),{rootMargin:'-12% 0px -55% 0px'});$$('.section').forEach(s=>sectionObserver.observe(s));
+const animObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=Number(el.dataset.count),d=Number.isInteger(n)?0:2;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(n,d);return}const start=performance.now();function tick(t){let p=Math.min((t-start)/950,1);el.textContent=fmt(n*(1-Math.pow(1-p,3)),d);if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);animObserver.unobserve(el)}));$$('[data-count]').forEach(e=>animObserver.observe(e));
+$$('.table-search').forEach(input=>input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();input.closest('section').querySelectorAll('tbody tr').forEach(tr=>tr.hidden=!tr.innerText.toLowerCase().includes(q))}));
+const keys=['date','ad','conversations','qualified','confirmed','delivered','revenue','spend'];const blank=(ad='')=>({date:'',ad,conversations:'',qualified:'',confirmed:'',delivered:'',revenue:'',spend:''});let rows=get('jinny-tracker-v1',[blank('form_3'),blank('form_2'),blank('form_1')]);if(!Array.isArray(rows))rows=[];
+function summary(){const complete=(ks)=>rows.filter(r=>ks.every(k=>r[k]!==''&&r[k]!=null&&Number.isFinite(Number(r[k]))));function ratio(a,b,scale=1){let rs=complete([a,b]);let den=rs.reduce((s,r)=>s+Number(r[b]),0);return den>0?fmt(rs.reduce((s,r)=>s+Number(r[a]),0)/den*scale,2):'—'}let values=[['معدل التأهيل',ratio('qualified','conversations',100),'%'],['معدل تأكيد الطلب',ratio('confirmed','conversations',100),'%'],['تكلفة الطلب المسلّم',ratio('spend','delivered'),' ج'],['ROAS',ratio('revenue','spend'),'×']];$('#trackerSummary').innerHTML=values.map(([l,v,u])=>`<div>${l}<b>${v==='—'?v:v+u}</b></div>`).join('')}
+function renderRows(){let tbody=$('#tracker tbody');tbody.replaceChildren();rows.forEach((r,i)=>{let tr=document.createElement('tr');keys.forEach(k=>{let td=document.createElement('td'),inp=document.createElement('input');inp.type=k==='date'?'date':k==='ad'?'text':'number';inp.dataset.key=k;inp.setAttribute('aria-label',k);if(inp.type==='number'){inp.min='0';inp.step=['revenue','spend'].includes(k)?'.01':'1'}inp.value=r[k]??'';inp.oninput=()=>{r[k]=inp.type==='number'&&inp.value!==''&&Number(inp.value)<0?'':inp.value;save('jinny-tracker-v1',rows);summary()};td.append(inp);tr.append(td)});let td=document.createElement('td'),b=document.createElement('button');b.textContent='×';b.className='remove';b.setAttribute('aria-label','حذف الصف');b.onclick=()=>{rows.splice(i,1);save('jinny-tracker-v1',rows);renderRows()};td.append(b);tr.append(td);tbody.append(tr)});summary()}
+$('#addRow').onclick=()=>{rows.push(blank());save('jinny-tracker-v1',rows);renderRows()};$('#csv').onclick=()=>{const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';let csv='\uFEFF'+[keys.join(','),...rows.map(r=>keys.map(k=>quote(r[k])).join(','))].join('\n');let url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));let a=document.createElement('a');a.href=url;a.download='jinny-sales-tracking.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};renderRows();
+$$('[data-evidence]').forEach(inp=>inp.onchange=()=>{let file=inp.files[0];if(!file)return;let img=inp.parentElement.querySelector('img');if(img.dataset.url)URL.revokeObjectURL(img.dataset.url);img.dataset.url=URL.createObjectURL(file);img.src=img.dataset.url;img.hidden=false});
+</script><div class="deck-control" id="deckControl"><button id="prev">→ السابق</button><span id="pageNumber">00 / 13</span><div class="deck-track"><i id="deckProgress"></i></div><button id="next">التالي ←</button><button id="exitDeck" title="إغلاق العرض">×</button></div><div id="toast" role="status"></div><script>(()=>{
+'use strict';
+const q=(x)=>document.querySelector(x), qa=(x)=>Array.from(document.querySelectorAll(x));
+const sections=qa('.section'), pages=[q('#home'),...sections], overview=q('#overview');
+let current=0, full=false, deck=false, motion=!matchMedia('(prefers-reduced-motion: reduce)').matches, toastTimer;
+function toast(t){q('#toast').textContent=t;q('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>q('#toast').classList.remove('show'),1800)}
+function setMotion(v){motion=v;document.body.classList.toggle('motion-off',!v);q('#motion').textContent=v?'◉':'○';q('#motion').title=v?'إيقاف الحركة':'تشغيل الحركة';q('#motion').setAttribute('aria-pressed',String(v));if(!v)qa('.reveal').forEach(e=>e.classList.add('revealed'))}
+setMotion(motion);q('#motion').onclick=()=>{setMotion(!motion);toast(motion?'تم تشغيل الحركة':'تم إيقاف الحركة')};
+const rev=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');rev.unobserve(e.target)}}),{threshold:.07});
+qa('.text-module,.kpi,.chart,.quick,.viz,.decision,.calculator,.workflow').forEach((e,i)=>{e.classList.add('reveal');e.style.setProperty('--delay',`${i%4*65}ms`);rev.observe(e)});document.body.classList.add('reveal-ready');
+function render(scroll=true){
+ pages.forEach((p,i)=>{p.classList.toggle('hidden-page',!full&&i!==current);p.classList.remove('page-in')});
+ overview.classList.toggle('hidden-page',deck||(!full&&current!==0));
+ if(!full&&motion){void pages[current].offsetWidth;pages[current].classList.add('page-in')}
+ qa('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===pages[current].id));
+ q('#crumb').textContent=current===0?'لوحة الأداء':q(`[data-nav="${pages[current].id}"] span:nth-child(2)`).textContent;
+ q('#mode').textContent=full?'◈ عرض الأقسام':'▤ التقرير الكامل';q('#pageNumber').textContent=`${String(current).padStart(2,'0')} / 13`;
+ q('#deckProgress').style.width=`${current/13*100}%`;q('#prev').disabled=current===0;q('#next').disabled=current===13;
+ q('.sidebar').classList.remove('open');
+ if(scroll){if(full)pages[current].scrollIntoView({behavior:motion?'smooth':'instant'});else window.scrollTo({top:0,behavior:'instant'})}
+}
+function go(i,hash=true){current=Math.max(0,Math.min(13,i));render();if(hash)history.replaceState(null,'','#'+pages[current].id)}
+qa('[data-nav],[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();let id=a.dataset.nav||a.dataset.go;go(pages.findIndex(p=>p.id===id))}));
+q('#explore').onclick=()=>go(1);q('#mode').onclick=()=>{full=!full;render();toast(full?'عرض التقرير الكامل':'عرض الأقسام المستقلة')};
+let prevFull=false;function presentation(on){if(on){prevFull=full;full=false;deck=true;document.body.classList.add('deck');go(current)}else{deck=false;full=prevFull;document.body.classList.remove('deck');render()} }
+q('#present').onclick=()=>presentation(true);q('#presentHero').onclick=()=>presentation(true);q('#exitDeck').onclick=()=>presentation(false);q('#prev').onclick=()=>go(current-1);q('#next').onclick=()=>go(current+1);
+window.addEventListener('keydown',e=>{if(!deck||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;if(e.key==='ArrowLeft'||e.key==='PageDown'){e.preventDefault();go(current+1)}if(e.key==='ArrowRight'||e.key==='PageUp'){e.preventDefault();go(current-1)}if(e.key==='Escape')presentation(false)});
+// stop previous navigation observer in section mode, leave it useful in full report
+if(typeof sectionObserver!=='undefined')sectionObserver.disconnect();
+const fullObserver=new IntersectionObserver(es=>{if(!full)return;es.forEach(e=>{if(e.isIntersecting){current=pages.indexOf(e.target);qa('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===e.target.id));q('#crumb').textContent=q(`[data-nav="${e.target.id}"] span:nth-child(2)`).textContent}})},{rootMargin:'-12% 0px -65% 0px'});pages.forEach(p=>fullObserver.observe(p));
+const initial=pages.findIndex(p=>'#'+p.id===location.hash);current=initial<0?0:initial;render(false);
+// Preserve previous charts that relied on a .seen class
+sections.forEach(s=>s.classList.add('seen'));
+const money=(v,d=2)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const spend=[['المبيعات',5463.82,75.41,'#89b9aa'],['التفاعل',1402.52,19.36,'#a7c7e7'],['زيارات الصفحة',378.64,5.23,'#f8aeb7']];
+const circle=2*Math.PI*88;let offset=0;const ns='http://www.w3.org/2000/svg';let selected=-1;
+function showRing(i){selected=i;q('#ringName').textContent=i<0?'إجمالي الصرف':spend[i][0];q('#ringVal').textContent=money(i<0?7244.98:spend[i][1]);qa('#ringSegments circle').forEach((c,j)=>{c.style.opacity=i<0||j===i?1:.26;c.style.strokeWidth=j===i?30:24});qa('#ringLegend button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))}
+spend.forEach(([name,val,pct,color],i)=>{const c=document.createElementNS(ns,'circle');for(const [k,v] of Object.entries({cx:110,cy:110,r:88,fill:'none',stroke:color,'stroke-width':24,'stroke-dasharray':`${circle*pct/100-4} ${circle}`,'stroke-dashoffset':-offset,'stroke-linecap':'round',tabindex:0,role:'button','aria-label':name+' '+pct+'%'}))c.setAttribute(k,v);c.style.cssText='cursor:pointer;transition:stroke-width .3s,opacity .3s;';offset+=circle*pct/100;c.addEventListener('click',()=>showRing(selected===i?-1:i));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showRing(selected===i?-1:i)}});q('#ringSegments').append(c);const b=document.createElement('button');b.innerHTML=`<i style="background:${color}"></i>${name} ${pct}%`;b.onclick=()=>showRing(selected===i?-1:i);q('#ringLegend').append(b)});showRing(-1);
+const chartData={conversations:{v:[131,154],d:0,unit:'',note:'إجمالي 285 محادثة. مجموعة egypt حققت حجمًا أعلى.'},cost:{v:[17.06,20.97],d:2,unit:' EGP',note:'lokalik أقل تكلفة للمحادثة بمقدار 3.91 جنيه؛ جودة الطلبات غير معروفة.'},spend:{v:[2234.51,3229.31],d:2,unit:' EGP',note:'إجمالي الإنفاق على المبيعات: 5,463.82 جنيه.'}};
+function chart(key){let t=chartData[key];q('#dynamicBars').innerHTML=t.v.map((v,i)=>`<div class="colbar"><strong>${money(v,t.d)}${t.unit}</strong><i style="--h:${v/Math.max(...t.v)*72}%"></i><small>New Sales ${i?'egypt':'lokalik'}</small></div>`).join('');q('#chartNote').textContent=t.note;qa('[data-chart]').forEach(b=>{b.classList.toggle('active',b.dataset.chart===key);b.setAttribute('aria-pressed',String(b.dataset.chart===key))})}
+qa('[data-chart]').forEach(b=>b.onclick=()=>chart(b.dataset.chart));chart('conversations');
+function calc(){let v=Math.max(0,Number(q('#calcSpend').value)||0),t=Math.max(0,Math.min(100,Number(q('#calcTax').value)||0))/100,f=Math.max(0,Math.min(100,Number(q('#calcFee').value)||0))/100;q('#taxOut').textContent=money(v*t);q('#feeOut').textContent=money(v*f);q('#totalOut').textContent=money(v*(1+t+f))}
+['calcSpend','calcTax','calcFee'].forEach(id=>q('#'+id).addEventListener('input',calc));q('#calcReset').onclick=()=>{q('#calcSpend').value=7244.98;q('#calcTax').value=14;q('#calcFee').value=20;calc()};calc();
+const journey=[['New message','وصول رسالة جديدة من الإعلان.'],['Qualified lead','تحديد اهتمام العميل واحتياجه الفعلي.'],['Offer sent','إرسال السعر والتفاصيل والعرض المناسب.'],['Follow-up','متابعة العميل المهتم مع احترام رغبته في عدم المتابعة.'],['Confirmed order','تأكيد الطلب وتسجيل قيمته ومصدره.'],['Delivered order','تسليم الطلب وتسجيل الإيراد الفعلي.']];
+journey.forEach(([n,t],i)=>{let b=document.createElement('button');b.innerHTML=`<b>${i+1}</b>${n}`;b.onclick=()=>{qa('#journey button').forEach((x,j)=>x.classList.toggle('active',i===j));q('#journeyInfo').textContent=t};q('#journey').append(b)});q('#journey button').click();
+// Canvas atmosphere with floating particles and pointer-responsive depth. All local; no CDN.
+const canvas=q('#atmosphere'),ctx=canvas.getContext('2d');let w,h,dpr,px=.5,py=.5;let particles=Array.from({length:46},(_,i)=>({x:((i*97)%997)/997,y:((i*173)%983)/983,r:1+(i%5)*.42,s:.000025+(i%7)*.000009}));
+function size(){dpr=Math.min(devicePixelRatio,1.5);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}size();addEventListener('resize',size);addEventListener('pointermove',e=>{px=e.clientX/w;py=e.clientY/h},{passive:true});
+let last=0;function frame(t){if(t-last>30){last=t;ctx.clearRect(0,0,w,h);if(motion&&!document.hidden){particles.forEach((p,i)=>{let x=((p.x+t*p.s)%1)*w+(px-.5)*(i%3+1)*12,y=((p.y+Math.sin(t*.0003+i)*.025+1)%1)*h+(py-.5)*15;ctx.beginPath();ctx.arc(x,y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(215,245,239,${.09+(i%4)*.05})`;ctx.fill()})}}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+// pointer-responsive glass reflections, without changing layout
+qa('.quick,.viz,.kpi').forEach(el=>{el.addEventListener('pointermove',e=>{if(!motion)return;let r=el.getBoundingClientRect();el.style.setProperty('--mx',`${e.clientX-r.left}px`);el.style.setProperty('--my',`${e.clientY-r.top}px`);el.classList.add('glint')});el.addEventListener('pointerleave',()=>el.classList.remove('glint'))});
+})();
+</script></body></html>
